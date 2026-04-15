@@ -1,0 +1,22 @@
+{
+	x: 1.0d,
+	y: 2.5d,
+	text: [
+		"{oilcraft.54057756.866dc7b5.text.0}"
+	],
+	dependencies: [
+		"a071f2a9"
+	],
+	tasks: [{
+		uid: "6c6b06cd",
+		type: "item",
+		items: [{
+			item: "antiqueatlas:empty_antique_atlas"
+		}]
+	}],
+	rewards: [{
+		uid: "3ff1cffa",
+		type: "xp",
+		xp: 6
+	}]
+}

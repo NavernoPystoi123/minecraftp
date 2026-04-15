@@ -1,0 +1,20 @@
+{
+	x: 13.0d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.54057756.784480b0.text.0}"
+	],
+	dependencies: [
+		"381949e9"
+	],
+	tasks: [{
+		uid: "51942e8a",
+		type: "checkmark",
+		title: "Постройте МЭ сеть"
+	}],
+	rewards: [{
+		uid: "c45044d5",
+		type: "xp",
+		xp: 1
+	}]
+}

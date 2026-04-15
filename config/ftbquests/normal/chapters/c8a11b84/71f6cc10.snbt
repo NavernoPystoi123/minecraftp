@@ -1,0 +1,39 @@
+{
+	title: "{oilcraft.c8a11b84.71f6cc10.title}",
+	x: 18.0d,
+	y: -0.5d,
+	shape: "octagon",
+	text: [
+		"{oilcraft.c8a11b84.71f6cc10.text.0}"
+	],
+	dependencies: [
+		"a1377cea"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "19ef3b06",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_pipe"
+		}]
+	},
+	{
+		uid: "651468bd",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_pump"
+		}]
+	},
+	{
+		uid: "3dcf79dc",
+		type: "item",
+		items: [{
+			item: "vehicle:gas_pump"
+		}]
+	}],
+	rewards: [{
+		uid: "649102d2",
+		type: "xp",
+		xp: 100
+	}]
+}

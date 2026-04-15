@@ -1,0 +1,40 @@
+{
+	title: "{oilcraft.b200e554.ad9fc123.title}",
+	x: 3.5d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.ad9fc123.text.0}"
+	],
+	dependencies: [
+		"4f3a0647"
+	],
+	tasks: [{
+		uid: "3bacb6e4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "logWood",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any logWood"
+				}
+			}
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "23437685",
+		type: "xp",
+		xp: 2
+	},
+	{
+		uid: "cf938df1",
+		type: "item",
+		item: "primal:flint_axe"
+	}]
+}

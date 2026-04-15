@@ -1,0 +1,27 @@
+{
+	x: 7.0d,
+	y: -4.0d,
+	text: [
+		"{oilcraft.a60206b0.42883390.text.0}"
+	],
+	dependencies: [
+		"f4e29852"
+	],
+	tasks: [{
+		uid: "5cb96fb4",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device0"
+		}]
+	}],
+	rewards: [{
+		uid: "e488f3f5",
+		type: "item",
+		item: "immersiveengineering:wirecoil"
+	},
+	{
+		uid: "9a78f9fd",
+		type: "xp",
+		xp: 3
+	}]
+}

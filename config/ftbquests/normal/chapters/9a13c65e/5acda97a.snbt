@@ -1,0 +1,29 @@
+{
+	x: -3.0d,
+	y: 3.5d,
+	text: [
+		"{oilcraft.9a13c65e.5acda97a.text.0}"
+	],
+	dependencies: [
+		"d1696f19"
+	],
+	tasks: [{
+		uid: "8552ead8",
+		type: "item",
+		items: [{
+			item: "improvedbackpacks:backpack"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8bb49696",
+		type: "item",
+		item: "improvedbackpacks:backpack"
+	},
+	{
+		uid: "3f42ac97",
+		type: "xp",
+		xp: 6
+	}]
+}

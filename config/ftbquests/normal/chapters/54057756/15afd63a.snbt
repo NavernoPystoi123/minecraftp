@@ -1,0 +1,32 @@
+{
+	title: "{oilcraft.54057756.15afd63a.title}",
+	x: -2.0d,
+	y: 1.0d,
+	description: "{oilcraft.54057756.15afd63a.description}",
+	text: [
+		"{oilcraft.54057756.15afd63a.text.0}"
+	],
+	dependencies: [
+		"7471d9ab"
+	],
+	tasks: [{
+		uid: "2ed10006",
+		type: "item",
+		title: "ЗОЛОТО!",
+		items: [{
+			item: "geolosys:cluster 1 1"
+		}],
+		count: 10L
+	}],
+	rewards: [{
+		uid: "4b2f3dff",
+		type: "item",
+		item: "geolosys:cluster 1 1",
+		count: 4
+	},
+	{
+		uid: "9725947e",
+		type: "xp",
+		xp: 2
+	}]
+}

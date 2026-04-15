@@ -1,0 +1,37 @@
+{
+	title: "{oilcraft.9a13c65e.fc299bd0.title}",
+	x: -2.5d,
+	y: 4.5d,
+	text: [
+		"{oilcraft.9a13c65e.fc299bd0.text.0}"
+	],
+	dependencies: [
+		"9f5f2921"
+	],
+	tasks: [{
+		uid: "1ef3c86e",
+		type: "item",
+		items: [{
+			item: "minecraft:saddle"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d031bc15",
+		type: "item",
+		items: [{
+			item: "minecraft:lead"
+		}]
+	}],
+	rewards: [{
+		uid: "77884cf7",
+		type: "item",
+		item: "animania:animania_manual"
+	},
+	{
+		uid: "bef36428",
+		type: "xp",
+		xp: 9
+	}]
+}

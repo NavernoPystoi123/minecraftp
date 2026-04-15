@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.e7940d7e.title}",
+	x: -7.5d,
+	y: 3.5d,
+	description: "{oilcraft.43dcb5a1.e7940d7e.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"c7758b13"
+	],
+	tasks: [{
+		uid: "0aa01e4b",
+		type: "kill",
+		entity: "minecraft:enderman",
+		value: 60L
+	}],
+	rewards: [{
+		uid: "52e82ffb",
+		type: "xp",
+		xp: 60
+	}]
+}

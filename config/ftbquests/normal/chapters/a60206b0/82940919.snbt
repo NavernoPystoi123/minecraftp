@@ -1,0 +1,29 @@
+{
+	x: 6.5d,
+	y: -3.0d,
+	text: [
+		"{oilcraft.a60206b0.82940919.text.0}"
+	],
+	dependencies: [
+		"e792ae32"
+	],
+	tasks: [{
+		uid: "5d71d935",
+		type: "item",
+		title: "Электрум",
+		items: [{
+			item: "immersiveengineering:metal 1 7"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "b1b5a292",
+		type: "item",
+		item: "immersiveengineering:metal 1 7"
+	},
+	{
+		uid: "2f80154f",
+		type: "xp",
+		xp: 3
+	}]
+}

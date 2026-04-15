@@ -1,0 +1,29 @@
+{
+	title: "{oilcraft.54057756.b9bbaf51.title}",
+	x: 13.0d,
+	y: 2.0d,
+	text: [
+		"{oilcraft.54057756.b9bbaf51.text.0}"
+	],
+	dependencies: [
+		"4962c4ea"
+	],
+	tasks: [{
+		uid: "9249b39b",
+		type: "item",
+		items: [{
+			item: "minecraft:diamond"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "0d2f008e",
+		type: "item",
+		item: "minecraft:diamond"
+	},
+	{
+		uid: "056c58d6",
+		type: "xp",
+		xp: 2
+	}]
+}

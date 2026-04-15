@@ -1,0 +1,28 @@
+{
+	title: "{oilcraft.43dcb5a1.539c7255.title}",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "minecraft:villager"
+			}
+		}
+	},
+	x: 3.0d,
+	y: -1.5d,
+	description: "Поговорить с крестьянином",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "c534ca38",
+		type: "stat",
+		stat: "stat.talkedToVillager",
+		value: 1
+	}],
+	rewards: [{
+		uid: "c9c4694a",
+		type: "xp",
+		xp: 1
+	}]
+}

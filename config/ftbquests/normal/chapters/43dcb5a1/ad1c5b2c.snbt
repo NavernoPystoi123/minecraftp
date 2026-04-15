@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.ad1c5b2c.title}",
+	x: 0.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.ad1c5b2c.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "54c172ff",
+		type: "kill",
+		entity: "twilightforest:tower_golem",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "929ac6d3",
+		type: "xp",
+		xp: 40
+	}]
+}

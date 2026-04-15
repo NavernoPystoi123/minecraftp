@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.54057756.1817f5d7.title}",
+	x: 1.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.54057756.1817f5d7.text.0}"
+	],
+	dependencies: [
+		"25a153ee"
+	],
+	tasks: [{
+		uid: "844ab8dd",
+		type: "dimension",
+		dim: 1
+	}],
+	rewards: [{
+		uid: "6171a6aa",
+		type: "xp",
+		xp: 10
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "{oilcraft.9a13c65e.d54f4bb7.title}",
+	x: 5.5d,
+	y: 9.5d,
+	shape: "circle",
+	dependencies: [
+		"602d74ea"
+	],
+	tasks: [{
+		uid: "975b5653",
+		type: "item",
+		items: [{
+			item: "forgecraft:forge_brick"
+		}]
+	}],
+	rewards: [{
+		uid: "1f0c54c9",
+		type: "item",
+		item: "primal:charcoal_good",
+		count: 6
+	},
+	{
+		uid: "8136549c",
+		type: "xp",
+		xp: 6
+	}]
+}

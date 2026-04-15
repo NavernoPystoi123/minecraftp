@@ -1,0 +1,40 @@
+{
+	title: "{oilcraft.b200e554.03483c0d.title}",
+	x: 5.0d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.03483c0d.text.0}"
+	],
+	dependencies: [
+		"ad9fc123"
+	],
+	tasks: [{
+		uid: "b1b20f69",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "worktableShelf",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any worktableShelf"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "1b6fc19f",
+		type: "xp",
+		xp: 12
+	},
+	{
+		uid: "8e6dee62",
+		type: "item",
+		item: "minecraft:apple",
+		count: 4
+	}]
+}

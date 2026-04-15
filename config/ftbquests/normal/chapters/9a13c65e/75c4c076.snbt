@@ -1,0 +1,29 @@
+{
+	x: -4.5d,
+	y: 8.0d,
+	text: [
+		"{oilcraft.9a13c65e.75c4c076.text.0}"
+	],
+	dependencies: [
+		"fab9eb9a"
+	],
+	tasks: [{
+		uid: "33c34942",
+		type: "item",
+		items: [{
+			item: "forgecraft:ironpickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3910327c",
+		type: "item",
+		item: "geolosys:pro_pick"
+	},
+	{
+		uid: "6c20878f",
+		type: "xp",
+		xp: 6
+	}]
+}

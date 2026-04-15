@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.dc2eb2d1.title}",
+	x: -2.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.dc2eb2d1.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "bd8a71bc",
+		type: "kill",
+		entity: "twilightforest:death_tome",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "74901dfc",
+		type: "xp",
+		xp: 40
+	}]
+}

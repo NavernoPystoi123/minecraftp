@@ -1,0 +1,28 @@
+{
+	title: "{oilcraft.b200e554.0257e1a2.title}",
+	x: 4.0d,
+	y: -6.0d,
+	text: [
+		"{oilcraft.b200e554.0257e1a2.text.0}"
+	],
+	dependencies: [
+		"b875a4e6"
+	],
+	tasks: [{
+		uid: "bf5aed2a",
+		type: "item",
+		items: [{
+			item: "primal:thatch"
+		}]
+	}],
+	rewards: [{
+		uid: "585df359",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "cb5dfe8c",
+		type: "item",
+		item: "minecraft:apple"
+	}]
+}

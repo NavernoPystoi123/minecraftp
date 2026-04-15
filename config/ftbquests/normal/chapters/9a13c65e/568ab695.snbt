@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.9a13c65e.568ab695.title}",
+	x: 2.0d,
+	y: 8.5d,
+	description: "{oilcraft.9a13c65e.568ab695.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"1286105f"
+	],
+	tasks: [{
+		uid: "4b288b23",
+		type: "item",
+		items: [{
+			item: "forgecraft:ironingotball"
+		}]
+	}],
+	rewards: [{
+		uid: "bb6f6ce2",
+		type: "item",
+		item: "geolosys:cluster",
+		count: 8
+	},
+	{
+		uid: "ec59f369",
+		type: "xp",
+		xp: 3
+	}]
+}

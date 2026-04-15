@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.e22fafd5.title}",
+	x: -5.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.e22fafd5.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "c3376b9d",
+		type: "kill",
+		entity: "twilightforest:slime_beetle",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "16288a5d",
+		type: "xp",
+		xp: 40
+	}]
+}

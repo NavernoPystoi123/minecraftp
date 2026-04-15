@@ -1,0 +1,69 @@
+{
+	x: 4.0d,
+	y: 3.0d,
+	dependencies: [
+		"e47c185d"
+	],
+	tasks: [{
+		uid: "f0f4ae36",
+		type: "item",
+		title: "Лодка",
+		items: [{
+			item: "minecraft:boat"
+		},
+		{
+			item: "minecraft:spruce_boat"
+		},
+		{
+			item: "minecraft:birch_boat"
+		},
+		{
+			item: "minecraft:jungle_boat"
+		},
+		{
+			item: "minecraft:acacia_boat"
+		},
+		{
+			item: "minecraft:dark_oak_boat"
+		},
+		{
+			item: "primal:boat_ironwood"
+		},
+		{
+			item: "primal:boat_yew"
+		},
+		{
+			item: "primal:boat_lacquer"
+		},
+		{
+			item: "primal:boat_corypha"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0273083a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"betterwithmods:baited_fishing_rod": {
+					bait: 0b
+				}
+			},
+			id: "minecraft:fishing_rod"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2c737841",
+		type: "item",
+		item: "minecraft:fish 1 2",
+		count: 3
+	},
+	{
+		uid: "b57fd879",
+		type: "xp",
+		xp: 12
+	}]
+}

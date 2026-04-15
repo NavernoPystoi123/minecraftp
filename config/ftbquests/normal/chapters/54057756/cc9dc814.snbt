@@ -1,0 +1,22 @@
+{
+	x: 13.0d,
+	y: -5.5d,
+	text: [
+		"{oilcraft.54057756.cc9dc814.text.0}"
+	],
+	dependencies: [
+		"edb2d537"
+	],
+	tasks: [{
+		uid: "edda71ec",
+		type: "item",
+		items: [{
+			item: "twilightforest:maze_map_empty"
+		}]
+	}],
+	rewards: [{
+		uid: "2883f122",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.9f1dda5b.title}",
+	x: -8.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.9f1dda5b.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "cb7ddd38",
+		type: "kill",
+		entity: "twilightforest:redcap",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "4a283e27",
+		type: "xp",
+		xp: 40
+	}]
+}

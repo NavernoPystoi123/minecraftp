@@ -1,0 +1,41 @@
+{
+	x: 6.5d,
+	y: -6.5d,
+	text: [
+		"{oilcraft.b200e554.90b60b99.text.0}",
+		"{oilcraft.b200e554.90b60b99.text.1}"
+	],
+	dependencies: [
+		"ceac198c"
+	],
+	tasks: [{
+		uid: "53d8c1a4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "logStack",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any logStack"
+				}
+			}
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "7bb3e79d",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "e5cbc540",
+		type: "item",
+		item: "minecraft:coal 1 1",
+		count: 2
+	}]
+}

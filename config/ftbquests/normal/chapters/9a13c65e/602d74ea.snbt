@@ -1,0 +1,45 @@
+{
+	x: 6.5d,
+	y: 8.5d,
+	shape: "gear",
+	text: [
+		"{oilcraft.9a13c65e.602d74ea.text.0}"
+	],
+	dependencies: [
+		"741a9d41"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7a7c421e",
+		type: "item",
+		title: "Меха для кузнецов",
+		items: [{
+			item: "forgecraft:pistonbellowsoak"
+		},
+		{
+			item: "forgecraft:pistonbellowsjungle"
+		},
+		{
+			item: "forgecraft:pistonbellowsbirch"
+		},
+		{
+			item: "forgecraft:pistonbellowsspruce"
+		},
+		{
+			item: "forgecraft:pistonbellowsdarkoak"
+		},
+		{
+			item: "forgecraft:pistonbellowsacacia"
+		}]
+	}],
+	rewards: [{
+		uid: "5e8a8591",
+		type: "item",
+		item: "geolosys:field_manual"
+	},
+	{
+		uid: "335c7721",
+		type: "xp",
+		xp: 6
+	}]
+}

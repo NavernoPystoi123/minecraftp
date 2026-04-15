@@ -1,0 +1,27 @@
+{
+	x: 5.0d,
+	y: -5.0d,
+	dependencies: [
+		"970a5af7"
+	],
+	tasks: [{
+		uid: "76c2add7",
+		type: "item",
+		items: [{
+			item: "primal:flint_workblade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6cfe0e27",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "1c907414",
+		type: "item",
+		item: "minecraft:cooked_cod",
+		count: 2
+	}]
+}

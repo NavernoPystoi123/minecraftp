@@ -1,0 +1,30 @@
+{
+	x: 13.5d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.c8a11b84.bcc105c8.text.0}"
+	],
+	dependencies: [
+		"7682cadd"
+	],
+	tasks: [{
+		uid: "2cdc4ecc",
+		type: "checkmark",
+		title: "Постройте какой-то транспорт"
+	}],
+	rewards: [{
+		uid: "62d1085f",
+		type: "item",
+		item: {
+			id: "vehicle:spray_can",
+			tag: {
+				remainingSprays: 5
+			}
+		}
+	},
+	{
+		uid: "a4d83a96",
+		type: "xp",
+		xp: 1
+	}]
+}

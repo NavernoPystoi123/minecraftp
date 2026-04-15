@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.89628d71.title}",
+	x: -4.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.89628d71.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "348c23e3",
+		type: "kill",
+		entity: "twilightforest:snow_guardian",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "079aad24",
+		type: "xp",
+		xp: 40
+	}]
+}

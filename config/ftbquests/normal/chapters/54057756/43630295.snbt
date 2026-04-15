@@ -1,0 +1,34 @@
+{
+	title: "{oilcraft.54057756.43630295.title}",
+	x: 3.0d,
+	y: -5.5d,
+	text: [
+		"{oilcraft.54057756.43630295.text.0}",
+		"{oilcraft.54057756.43630295.text.1}"
+	],
+	dependencies: [
+		"d8732236"
+	],
+	tasks: [{
+		uid: "2ae0e500",
+		type: "item",
+		items: [{
+			item: "minecraft:wheat"
+		}]
+	}],
+	rewards: [{
+		uid: "69f72bb2",
+		type: "item",
+		item: {
+			id: "twilightforest:glass_sword",
+			tag: {
+				Unbreakable: 1b
+			}
+		}
+	},
+	{
+		uid: "397e999f",
+		type: "xp",
+		xp: 10
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.b200e554.970a5af7.title}",
+	x: 5.0d,
+	y: -3.5d,
+	text: [
+		"{oilcraft.b200e554.970a5af7.text.0}",
+		"{oilcraft.b200e554.970a5af7.text.1}"
+	],
+	dependencies: [
+		"03483c0d"
+	],
+	tasks: [{
+		uid: "3e399713",
+		type: "item",
+		items: [{
+			item: "primal:flint_point"
+		}],
+		count: 2L
+	}],
+	rewards: [{
+		uid: "180c2c12",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "702c26e4",
+		type: "item",
+		item: "primal:bone_point"
+	}]
+}

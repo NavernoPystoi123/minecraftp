@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.ec04cd33.title}",
+	icon: "minecraft:stone_sword",
+	x: 4.0d,
+	y: -2.5d,
+	description: "{oilcraft.43dcb5a1.ec04cd33.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"a12d3a45"
+	],
+	tasks: [{
+		uid: "58567b03",
+		type: "stat",
+		stat: "stat.mobKills",
+		value: 400
+	}],
+	rewards: [{
+		uid: "be957b81",
+		type: "xp",
+		xp: 250
+	}]
+}

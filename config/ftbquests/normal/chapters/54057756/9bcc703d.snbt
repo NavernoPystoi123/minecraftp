@@ -1,0 +1,20 @@
+{
+	x: 15.0d,
+	y: 1.0d,
+	text: [
+		"{oilcraft.54057756.9bcc703d.text.0}"
+	],
+	dependencies: [
+		"b9bbaf51"
+	],
+	tasks: [{
+		uid: "b1d13ed7",
+		type: "checkmark",
+		title: "Создайте портал в Сумеречный лес"
+	}],
+	rewards: [{
+		uid: "a6d18bff",
+		type: "xp",
+		xp: 1
+	}]
+}

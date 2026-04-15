@@ -1,0 +1,30 @@
+{
+	x: -5.0d,
+	y: 1.0d,
+	text: [
+		"{oilcraft.54057756.2ddea62d.text.0}"
+	],
+	dependencies: [
+		"d82f0773"
+	],
+	tasks: [{
+		uid: "8f26d69b",
+		type: "item",
+		title: "Кварц",
+		items: [{
+			item: "minecraft:quartz"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "4945a834",
+		type: "item",
+		item: "primal:quartz_vitrified",
+		count: 5
+	},
+	{
+		uid: "245820cf",
+		type: "xp",
+		xp: 2
+	}]
+}

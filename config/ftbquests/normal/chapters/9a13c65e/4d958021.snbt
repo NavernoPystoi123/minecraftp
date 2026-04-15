@@ -1,0 +1,55 @@
+{
+	title: "{oilcraft.9a13c65e.4d958021.title}",
+	x: 0.0d,
+	y: 11.5d,
+	text: [
+		"{oilcraft.9a13c65e.4d958021.text.0}"
+	],
+	dependencies: [
+		"6affcf61"
+	],
+	tasks: [{
+		uid: "dced1bc4",
+		type: "item",
+		items: [{
+			item: "waterstrainer:strainer_base"
+		}]
+	},
+	{
+		uid: "114016a3",
+		type: "item",
+		items: [{
+			item: "waterstrainer:strainer_survivalist"
+		},
+		{
+			item: "waterstrainer:strainer_survivalist_solid"
+		},
+		{
+			item: "waterstrainer:strainer_survivalist_reinforced"
+		},
+		{
+			item: "waterstrainer:strainer_survivalist_dense"
+		},
+		{
+			item: "waterstrainer:strainer_survivalist_dense_solid"
+		},
+		{
+			item: "waterstrainer:strainer_survivalist_dense_reinforced"
+		},
+		{
+			item: "waterstrainer:strainer_fisherman"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "810aec2a",
+		type: "item",
+		item: "waterstrainer:strainer_survivalist"
+	},
+	{
+		uid: "7c1087d0",
+		type: "xp",
+		xp: 6
+	}]
+}

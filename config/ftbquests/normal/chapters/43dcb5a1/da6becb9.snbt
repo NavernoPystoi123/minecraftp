@@ -1,0 +1,19 @@
+{
+	title: "{oilcraft.43dcb5a1.da6becb9.title}",
+	icon: "primal:flint_hatchet",
+	x: 5.5d,
+	y: 0.5d,
+	description: "{oilcraft.43dcb5a1.da6becb9.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"b200e554",
+		"85c843dd"
+	],
+	rewards: [{
+		uid: "c1bc1342",
+		type: "xp",
+		xp: 1000
+	}]
+}

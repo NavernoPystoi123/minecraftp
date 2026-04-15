@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: 10.0d,
+	text: [
+		"{oilcraft.9a13c65e.904d395f.text.0}"
+	],
+	dependencies: [
+		"03b5d716"
+	],
+	tasks: [{
+		uid: "3f728f1f",
+		type: "item",
+		items: [{
+			item: "forgecraft:cleanironlongsword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f68d684d",
+		type: "item",
+		item: "forgecraft:ironingotball",
+		count: 3
+	},
+	{
+		uid: "63d2c41e",
+		type: "xp",
+		xp: 6
+	}]
+}

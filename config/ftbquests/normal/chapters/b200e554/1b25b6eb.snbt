@@ -1,0 +1,29 @@
+{
+	x: 6.5d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.b200e554.1b25b6eb.text.0}"
+	],
+	dependencies: [
+		"674016db"
+	],
+	tasks: [{
+		uid: "ab537f16",
+		type: "item",
+		items: [{
+			item: "primal:stone_gallagher"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9a195ea2",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "c7d7c151",
+		type: "item",
+		item: "minecraft:bone"
+	}]
+}

@@ -1,0 +1,56 @@
+{
+	title: "{oilcraft.c8a11b84.f663270a.title}",
+	x: 15.5d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.c8a11b84.f663270a.text.0}"
+	],
+	dependencies: [
+		"12360e40"
+	],
+	tasks: [{
+		uid: "3e408945",
+		type: "item",
+		items: [{
+			item: "minecraft:blaze_rod"
+		}]
+	},
+	{
+		uid: "6206f932",
+		type: "item",
+		items: [{
+			item: "primal:charcoal_fair"
+		},
+		{
+			item: "minecraft:coal"
+		},
+		{
+			item: "minecraft:coal 1 1"
+		},
+		{
+			item: "primal:charcoal_good"
+		},
+		{
+			item: "primal:charcoal_high"
+		}]
+	},
+	{
+		uid: "12213884",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_pearl"
+		}]
+	},
+	{
+		uid: "c12a267f",
+		type: "item",
+		items: [{
+			item: "minecraft:glowstone_dust"
+		}]
+	}],
+	rewards: [{
+		uid: "d9fbde13",
+		type: "xp",
+		xp: 8
+	}]
+}

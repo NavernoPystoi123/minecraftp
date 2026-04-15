@@ -1,0 +1,29 @@
+{
+	x: 12.0d,
+	y: -2.5d,
+	text: [
+		"{oilcraft.54057756.fc887bb4.text.0}"
+	],
+	dependencies: [
+		"784480b0"
+	],
+	tasks: [{
+		uid: "c31d0927",
+		type: "item",
+		items: [{
+			item: "storagenetwork:remote"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "da98f39d",
+		type: "item",
+		item: "geolosys:cluster 1 1",
+		count: 6
+	},
+	{
+		uid: "5d9324f0",
+		type: "xp",
+		xp: 3
+	}]
+}

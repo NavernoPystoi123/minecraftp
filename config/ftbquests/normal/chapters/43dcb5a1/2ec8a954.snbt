@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.2ec8a954.title}",
+	icon: "minecraft:spruce_boat",
+	x: 2.0d,
+	y: -5.0d,
+	description: "{oilcraft.43dcb5a1.2ec8a954.description}",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "67e5c2b0",
+		type: "stat",
+		stat: "stat.boatOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "9ed6ef7a",
+		type: "xp",
+		xp: 5
+	}]
+}

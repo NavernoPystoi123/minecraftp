@@ -1,0 +1,17 @@
+{
+	x: 16.5d,
+	y: -0.5d,
+	dependencies: [
+		"f663270a"
+	],
+	tasks: [{
+		uid: "50c04852",
+		type: "checkmark",
+		title: "Вырабатывайте топливо для вашего трансорта"
+	}],
+	rewards: [{
+		uid: "0abd7b80",
+		type: "xp",
+		xp: 1
+	}]
+}

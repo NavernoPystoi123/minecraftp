@@ -1,0 +1,26 @@
+{
+	x: 0.5d,
+	y: 7.0d,
+	dependencies: [
+		"568ab695"
+	],
+	tasks: [{
+		uid: "c13216a2",
+		type: "item",
+		items: [{
+			item: "primal:tannin_ground"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "b60234a6",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "f5c64baa",
+		type: "item",
+		item: "geolosys:cluster",
+		count: 4
+	}]
+}

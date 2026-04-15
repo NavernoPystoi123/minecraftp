@@ -1,0 +1,22 @@
+{
+	x: -0.5d,
+	y: 2.5d,
+	text: [
+		"{oilcraft.54057756.a071f2a9.text.0}"
+	],
+	dependencies: [
+		"f394ced7"
+	],
+	tasks: [{
+		uid: "a7504b48",
+		type: "item",
+		items: [{
+			item: "minecraft:compass"
+		}]
+	}],
+	rewards: [{
+		uid: "59edf3d2",
+		type: "xp",
+		xp: 6
+	}]
+}

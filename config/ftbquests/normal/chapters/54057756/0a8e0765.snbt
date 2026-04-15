@@ -1,0 +1,36 @@
+{
+	title: "{oilcraft.54057756.0a8e0765.title}",
+	x: -2.0d,
+	y: 0.0d,
+	text: [
+		"{oilcraft.54057756.0a8e0765.text.0}"
+	],
+	dependencies: [
+		"954b1344"
+	],
+	tasks: [{
+		uid: "910261f3",
+		type: "item",
+		items: [{
+			item: "rustic:retort_advanced"
+		}],
+		count: 3L
+	},
+	{
+		uid: "e894b0d0",
+		type: "item",
+		items: [{
+			item: "rustic:condenser_advanced"
+		}]
+	}],
+	rewards: [{
+		uid: "a56f22bb",
+		type: "item",
+		item: "minecraft:brewing_stand"
+	},
+	{
+		uid: "e3525284",
+		type: "xp",
+		xp: 12
+	}]
+}

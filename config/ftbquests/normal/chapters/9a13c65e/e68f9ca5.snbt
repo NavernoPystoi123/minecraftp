@@ -1,0 +1,29 @@
+{
+	title: "{oilcraft.9a13c65e.e68f9ca5.title}",
+	x: -6.0d,
+	y: 8.0d,
+	text: [
+		"{oilcraft.9a13c65e.e68f9ca5.text.0}"
+	],
+	dependencies: [
+		"75c4c076"
+	],
+	tasks: [{
+		uid: "91fe761f",
+		type: "item",
+		items: [{
+			item: "minecraft:obsidian"
+		}],
+		count: 10L
+	}],
+	rewards: [{
+		uid: "02d3f63c",
+		type: "item",
+		item: "minecraft:flint_and_steel"
+	},
+	{
+		uid: "c40ec3b4",
+		type: "xp",
+		xp: 2
+	}]
+}

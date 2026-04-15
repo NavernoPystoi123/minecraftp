@@ -1,0 +1,28 @@
+{
+	title: "{oilcraft.b200e554.224b8161.title}",
+	x: 6.0d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.b200e554.224b8161.text.0}"
+	],
+	dependencies: [
+		"03483c0d"
+	],
+	tasks: [{
+		uid: "46962229",
+		type: "item",
+		items: [{
+			item: "minecraft:chest"
+		}]
+	}],
+	rewards: [{
+		uid: "c2b2cf23",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "d63f9b01",
+		type: "item",
+		item: "minecraft:apple"
+	}]
+}

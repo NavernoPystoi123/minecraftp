@@ -1,0 +1,36 @@
+{
+	x: 0.0d,
+	y: 4.0d,
+	text: [
+		"{oilcraft.54057756.466e09cf.text.0}"
+	],
+	dependencies: [
+		"e0986e5b"
+	],
+	tasks: [{
+		uid: "18edb24d",
+		type: "item",
+		title: "Фермерство",
+		items: [{
+			item: "sereneseasons:greenhouse_glass"
+		}],
+		count: 16L
+	},
+	{
+		uid: "09edd2af",
+		type: "item",
+		items: [{
+			item: "sereneseasons:season_sensor_spring"
+		}]
+	}],
+	rewards: [{
+		uid: "f29feec3",
+		type: "item",
+		item: "sereneseasons:season_clock"
+	},
+	{
+		uid: "27181fe0",
+		type: "xp",
+		xp: 9
+	}]
+}

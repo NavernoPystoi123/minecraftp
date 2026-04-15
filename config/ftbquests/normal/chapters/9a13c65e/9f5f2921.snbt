@@ -1,0 +1,29 @@
+{
+	title: "{oilcraft.9a13c65e.9f5f2921.title}",
+	x: -1.5d,
+	y: 5.5d,
+	text: [
+		"{oilcraft.9a13c65e.9f5f2921.text.0}"
+	],
+	dependencies: [
+		"be247437"
+	],
+	tasks: [{
+		uid: "9f716de5",
+		type: "item",
+		items: [{
+			item: "minecraft:leather"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "1f122d61",
+		type: "item",
+		item: "minecraft:leather"
+	},
+	{
+		uid: "1f5d6412",
+		type: "xp",
+		xp: 2
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	title: "{oilcraft.9a13c65e.ccb792de.title}",
+	x: 5.0d,
+	y: 8.5d,
+	dependencies: [
+		"602d74ea"
+	],
+	tasks: [{
+		uid: "78fb7f90",
+		type: "item",
+		items: [{
+			item: "forgecraft:bloomery_brick"
+		}]
+	}],
+	rewards: [{
+		uid: "aed80337",
+		type: "item",
+		item: "primal:charcoal_good",
+		count: 6
+	},
+	{
+		uid: "379807cc",
+		type: "xp",
+		xp: 6
+	}]
+}

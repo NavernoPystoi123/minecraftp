@@ -1,0 +1,33 @@
+{
+	title: "{oilcraft.b200e554.7309f854.title}",
+	x: 5.0d,
+	y: -6.5d,
+	text: [
+		"{oilcraft.b200e554.7309f854.text.0}"
+	],
+	dependencies: [
+		"0257e1a2"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "22898bf8",
+		type: "item",
+		items: [{
+			id: "primal:tatami_bed",
+			tag: {
+				type: "oak"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "02596d37",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "ff18decd",
+		type: "item",
+		item: "minecraft:apple",
+		count: 2
+	}]
+}

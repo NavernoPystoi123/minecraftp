@@ -1,0 +1,35 @@
+{
+	x: 10.0d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.c8a11b84.993a9c6a.text.0}"
+	],
+	dependencies: [
+		"76564be7"
+	],
+	tasks: [{
+		uid: "4f8ed23f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					Size: 1,
+					Items: []
+				}
+			},
+			id: "immersivepetroleum:speedboat"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "10c55c53",
+		type: "item",
+		item: "immersiveengineering:jerrycan"
+	},
+	{
+		uid: "55fadacb",
+		type: "xp",
+		xp: 6
+	}]
+}

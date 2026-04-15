@@ -1,0 +1,21 @@
+itemGroup.waterstrainer.main=Water Strainer
+
+tile.waterstrainer.strainer_base.name=Основание фильтра
+
+item.waterstrainer.efficiency_meter.name=Измеритель Эффективности
+item.waterstrainer.garden_trowel.name=Садовый Совок
+item.waterstrainer.worm.name=Червь
+item.waterstrainer.super_worm.name=Супер Червь
+item.waterstrainer.bait_pot.name=Горшок с Приманкой
+item.waterstrainer.net.name=Сеть
+item.waterstrainer.dense_net.name=Плотная Сеть
+
+item.waterstrainer.strainer_survivalist.name=Сито Выжившего
+item.waterstrainer.strainer_survivalist_solid.name=Твёрдое Сито Выжившего
+item.waterstrainer.strainer_survivalist_reinforced.name=Усиленное Сито Выжившего
+
+item.waterstrainer.strainer_survivalist_dense.name=Сито Выжившего(Плотный)
+item.waterstrainer.strainer_survivalist_dense_solid.name=Твёрдое Сито Выжившего(Плотный)
+item.waterstrainer.strainer_survivalist_dense_reinforced.name=Усиленное Сито Выжившего(Плотный)
+
+item.waterstrainer.strainer_fisherman.name=Сито Рыбака

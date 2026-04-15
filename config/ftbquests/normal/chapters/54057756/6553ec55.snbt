@@ -1,0 +1,24 @@
+{
+	x: 9.5d,
+	y: -1.0d,
+	dependencies: [
+		"0f8ce593"
+	],
+	tasks: [{
+		uid: "4f8a596e",
+		type: "item",
+		items: [{
+			item: "storagedrawers:compdrawers"
+		}]
+	}],
+	rewards: [{
+		uid: "9a30b28b",
+		type: "item",
+		item: "storagedrawers:upgrade_storage 1 1"
+	},
+	{
+		uid: "a2d90767",
+		type: "xp",
+		xp: 6
+	}]
+}

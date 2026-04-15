@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.9a13c65e.d1696f19.title}",
+	x: -1.5d,
+	y: 4.0d,
+	text: [
+		"{oilcraft.9a13c65e.d1696f19.text.0}"
+	],
+	dependencies: [
+		"9f5f2921"
+	],
+	tasks: [{
+		uid: "6c230468",
+		type: "item",
+		items: [{
+			item: "improvedbackpacks:tanned_leather"
+		}],
+		count: 6L
+	}],
+	rewards: [{
+		uid: "3aae4a9a",
+		type: "xp",
+		xp: 3
+	}]
+}

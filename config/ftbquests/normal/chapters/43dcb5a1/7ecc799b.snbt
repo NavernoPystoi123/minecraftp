@@ -1,0 +1,25 @@
+{
+	title: "{oilcraft.43dcb5a1.7ecc799b.title}",
+	icon: "minecraft:skull 1 5",
+	x: 7.5d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.7ecc799b.description}",
+	text: [
+		"{oilcraft.43dcb5a1.7ecc799b.text.0}"
+	],
+	dependencies: [
+		"1ab5e603"
+	],
+	size: 1.3d,
+	tasks: [{
+		uid: "3e9cd62d",
+		type: "kill",
+		entity: "minecraft:ender_dragon",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "2ae63cea",
+		type: "xp",
+		xp: 2400
+	}]
+}

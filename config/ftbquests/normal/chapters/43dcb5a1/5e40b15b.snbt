@@ -1,0 +1,20 @@
+{
+	title: "{oilcraft.43dcb5a1.5e40b15b.title}",
+	icon: "minecraft:tallgrass 1 1",
+	disable_toast: true,
+	x: 2.5d,
+	y: 2.5d,
+	shape: "rsquare",
+	description: "{oilcraft.43dcb5a1.5e40b15b.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"85c843dd"
+	],
+	tasks: [{
+		uid: "20e0bc35",
+		type: "dimension",
+		dim: 0
+	}]
+}

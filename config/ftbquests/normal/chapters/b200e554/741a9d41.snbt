@@ -1,0 +1,27 @@
+{
+	title: "{oilcraft.b200e554.741a9d41.title}",
+	x: 10.0d,
+	y: -3.5d,
+	shape: "octagon",
+	text: [
+		"{oilcraft.b200e554.741a9d41.text.0}"
+	],
+	dependencies: [
+		"23db1b9e",
+		"0990e579"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "20f7b8ef",
+		type: "item",
+		items: [{
+			item: "minecraft:brick"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "3d96f21e",
+		type: "xp",
+		xp: 20
+	}]
+}

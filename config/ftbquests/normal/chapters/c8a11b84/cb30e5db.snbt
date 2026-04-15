@@ -1,0 +1,20 @@
+{
+	x: 9.0d,
+	y: 0.5d,
+	text: [
+		"{oilcraft.c8a11b84.cb30e5db.text.0}"
+	],
+	dependencies: [
+		"3e902b3b"
+	],
+	tasks: [{
+		uid: "9d4869ac",
+		type: "checkmark",
+		title: "Постройте резервуар"
+	}],
+	rewards: [{
+		uid: "c0d8d2ee",
+		type: "xp",
+		xp: 1
+	}]
+}

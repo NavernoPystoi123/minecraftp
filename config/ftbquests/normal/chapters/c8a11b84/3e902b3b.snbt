@@ -1,0 +1,38 @@
+{
+	title: "{oilcraft.c8a11b84.3e902b3b.title}",
+	x: 8.0d,
+	y: 1.5d,
+	text: [
+		"{oilcraft.c8a11b84.3e902b3b.text.0}"
+	],
+	dependencies: [
+		"2febb319"
+	],
+	tasks: [{
+		uid: "c08e7fba",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 1 9"
+		}],
+		count: 34L
+	},
+	{
+		uid: "3f82a895",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_decoration"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "d877f380",
+		type: "item",
+		item: "immersiveengineering:sheetmetal 1 9",
+		count: 12
+	},
+	{
+		uid: "62179c38",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	title: "2. Железо",
+	icon: "immersiveengineering:metal 1 8",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: -1.0d,
+		y: 7.5d,
+		width: 32.0d,
+		height: 18.0d,
+		rotation: 0.0d,
+		image: "quests:2background.png",
+		hover: [],
+		click: "",
+		dev: false
+	},
+	{
+		x: 3.5d,
+		y: 7.0d,
+		width: 1.0d,
+		height: 1.0d,
+		rotation: 0.0d,
+		image: "quests:site.png",
+		hover: [
+			"Гайд по моду Kitsu's ForgeCraft"
+		],
+		click: "https://youtu.be/W_bE3CgIxOo",
+		dev: false
+	}]
+}

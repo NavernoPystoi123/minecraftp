@@ -1,0 +1,57 @@
+#Blocks
+tile.primal_tech.clay_kiln.name=Глиняная Печь
+tile.primal_tech.flint_block.name=Кремневый Блок
+tile.primal_tech.stick_bundle.name=Пучок Палок
+tile.primal_tech.fibre_torch.name=Потухший Волоконный Факел 
+tile.primal_tech.fibre_torch_lit.name=Волоконный Факел 
+tile.primal_tech.charcoal_block.name=Необработанный Древесный Уголь
+tile.primal_tech.work_stump.name=Рабочий Пенёк
+tile.primal_tech.work_stump_upgraded.name=Рабочий Пенёк Ур2
+tile.primal_tech.stone_grill.name=Каменный Гриль
+tile.primal_tech.wooden_hopper.name=Деревянная Воронка Ур2
+tile.primal_tech.charcoal_hopper.name=Горящая кора
+tile.primal_tech.water_saw.name=Водяная Пила
+tile.primal_tech.stone_anvil.name=Каменная Наковальня
+tile.primal_tech.leaf_bed.name=Кровать из соломы и листьев
+tile.primal_tech.wooden_basin.name=Деревянный Таз
+
+#Items
+item.primal_tech.fire_sticks.name=Палки для розжига
+item.primal_tech.bone_pickaxe.name=Костяная кирка
+item.primal_tech.bone_axe.name=Костяной Топор
+item.primal_tech.bone_shovel.name=Костяная Лопата
+item.primal_tech.bone_sword.name=Костяной Меч
+item.primal_tech.bone_knife.name=Костяной Ножик
+item.primal_tech.bone_shard.name=Осколок Кости
+item.primal_tech.plant_fibres.name=Растительное Волокно
+item.primal_tech.twine.name=Бечёвка
+item.primal_tech.bone_shears.name=Костяные Ножницы
+item.primal_tech.rock.name=Ремесленный Камень
+item.primal_tech.wood_club.name=Деревянная Булава
+item.primal_tech.stone_club.name=Каменная Булава
+item.primal_tech.bone_club.name=Костяная Булава
+item.primal_tech.flint_edged_disc.name=Лезвие Водяной Пилы
+item.primal_tech.fluid_bladder.name=Примитивный Резервуар
+item.primal_tech.stone_mallet.name=Каменный Молот
+item.primal_tech.leaf_bed.name=Кровать из соломы и листьев
+
+#Creative Tab
+itemGroup.primal_tech=Primal Tech
+
+#Tool Tips
+tooltip.fire_sticks_1=Возьмите в обе руки и нажмите правой кнопкой мыши по блоку.
+tooltip.fire_sticks_2=Поджигает указанный блок. Одноразовое использование.
+tooltip.mallet_1=Ударь по Каменной Наковальне. Просто камень на палочке.
+tooltip.clubs=Необычный Мультиинструмент. Ломает блоки и черепа.
+tooltip.leaf_bed=Просто кровать из листьев и соломы, вы чувствуете, что это не удобно, но необычно.
+tooltip.clay_kiln=Нужен не сгораемый блок под ним, например адский камень, Может плавить некоторые блоки.
+tooltip.stick_bundle=Просто куча палок, и ничего больше.
+tooltip.charcoal_block=Работает как адский камень, на нём огонь будет гореть вечно. Может использоваться в качестве топлива.
+tooltip.work_stump=Держит по одному предмету на слот. Кликайте Ремесленным Камнем до тех пор, пока рецепт не будет готов(пкм). Имеет полку для хранения камня Ремесленного Камня.
+tooltip.stone_grill=Печь малой мощности. Нужен не сгораемый блок под ним, как адский камень.
+tooltip.wooden_hopper=Воронка с 4 слотами
+tooltip.charcoal_hopper=Поставьте под Каменным Грилем или Глиняной Печью, чтобы собирать готовые предметы и при это поддерживать огонь.
+tooltip.work_stump_mk2=Может хранить стак предметов в 1 слоте, также крафтит предметы.
+tooltip.water_saw=Требуется текущая вода под ним. Нарезает брёвна на доски.
+tooltip.stone_anvil=Положите предмет на неё и побей Каменным молотом.
+tooltip.wooden_basin=Наполни таз жидкостью, добавь нужные предметы и покрути(пкм).

@@ -1,0 +1,40 @@
+{
+	title: "{oilcraft.b200e554.d2a28c4b.title}",
+	x: 3.5d,
+	y: -3.5d,
+	text: [
+		"{oilcraft.b200e554.d2a28c4b.text.0}"
+	],
+	dependencies: [
+		"23fa7c1e"
+	],
+	tasks: [{
+		uid: "661096ca",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "dryingrack",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any dryingrack"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "8552b350",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "6ced198e",
+		type: "item",
+		item: "minecraft:beetroot_seeds",
+		count: 4
+	}]
+}

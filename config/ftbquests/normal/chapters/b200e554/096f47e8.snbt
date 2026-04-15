@@ -1,0 +1,41 @@
+{
+	title: "{oilcraft.b200e554.096f47e8.title}",
+	x: 2.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.b200e554.096f47e8.text.0}"
+	],
+	dependencies: [
+		"23fa7c1e"
+	],
+	tasks: [{
+		uid: "0399b4d1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "barrel",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any barrel"
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d12013f2",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "ccc5cb0d",
+		type: "item",
+		item: "minecraft:melon_seeds",
+		count: 4
+	}]
+}

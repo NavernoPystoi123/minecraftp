@@ -1,0 +1,30 @@
+{
+	x: -0.5d,
+	y: 7.5d,
+	text: [
+		"{oilcraft.9a13c65e.0b7d5ca9.text.0}"
+	],
+	dependencies: [
+		"568ab695"
+	],
+	tasks: [{
+		uid: "49f0a481",
+		type: "item",
+		items: [{
+			item: "primal:cauldron"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "798e8b20",
+		type: "item",
+		item: "primal:charcoal_good",
+		count: 3
+	},
+	{
+		uid: "617849e7",
+		type: "xp",
+		xp: 6
+	}]
+}

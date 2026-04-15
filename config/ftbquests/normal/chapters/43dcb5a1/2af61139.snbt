@@ -1,0 +1,19 @@
+{
+	title: "{oilcraft.43dcb5a1.2af61139.title}",
+	icon: "betterwithmods:saw",
+	x: 7.5d,
+	y: 0.5d,
+	description: "{oilcraft.43dcb5a1.2af61139.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"85c843dd",
+		"54057756"
+	],
+	rewards: [{
+		uid: "33d60b2b",
+		type: "xp",
+		xp: 1000
+	}]
+}

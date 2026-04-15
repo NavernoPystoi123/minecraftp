@@ -1,0 +1,29 @@
+{
+	x: 6.5d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.a671de25.text.0}"
+	],
+	dependencies: [
+		"03483c0d"
+	],
+	tasks: [{
+		uid: "a6bd554f",
+		type: "item",
+		items: [{
+			item: "primal:flint_pickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1212d5d8",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "31a72ee2",
+		type: "item",
+		item: "primal:bone_pickaxe"
+	}]
+}

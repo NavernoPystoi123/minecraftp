@@ -1,0 +1,22 @@
+{
+	x: 6.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.54057756.1a2dc682.text.0}"
+	],
+	dependencies: [
+		"6797689a"
+	],
+	tasks: [{
+		uid: "9ad83cbc",
+		type: "item",
+		items: [{
+			item: "twilightforest:magic_beans"
+		}]
+	}],
+	rewards: [{
+		uid: "2db00ec8",
+		type: "xp",
+		xp: 10
+	}]
+}

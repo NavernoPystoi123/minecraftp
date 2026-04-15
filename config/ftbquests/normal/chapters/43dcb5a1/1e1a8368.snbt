@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.1e1a8368.title}",
+	x: -6.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.1e1a8368.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	tasks: [{
+		uid: "cf79e26b",
+		type: "kill",
+		entity: "minecraft:slime",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "64be6b5b",
+		type: "xp",
+		xp: 10
+	}]
+}

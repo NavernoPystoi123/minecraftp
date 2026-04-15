@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.9a13c65e.a569a0aa.title}",
+	x: -1.5d,
+	y: 11.5d,
+	text: [
+		"{oilcraft.9a13c65e.a569a0aa.text.0}"
+	],
+	dependencies: [
+		"4d958021"
+	],
+	tasks: [{
+		uid: "6dc9b602",
+		type: "item",
+		items: [{
+			item: "waterstrainer:worm"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "dfd6d6b9",
+		type: "item",
+		item: "waterstrainer:worm",
+		count: 3
+	},
+	{
+		uid: "64ec479c",
+		type: "xp",
+		xp: 2
+	}]
+}

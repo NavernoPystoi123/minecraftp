@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.a114db37.title}",
+	x: 7.5d,
+	y: 3.5d,
+	description: "{oilcraft.43dcb5a1.a114db37.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"9f6e7ad5"
+	],
+	tasks: [{
+		uid: "76df38cf",
+		type: "kill",
+		entity: "minecraft:magma_cube",
+		value: 60L
+	}],
+	rewards: [{
+		uid: "b3f36793",
+		type: "xp",
+		xp: 120
+	}]
+}

@@ -1,0 +1,46 @@
+{
+	title: "1. Начало",
+	icon: "primal:flint_hatchet",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 3.5d,
+		y: -3.5d,
+		width: 32.0d,
+		height: 18.0d,
+		rotation: 0.0d,
+		image: "quests:1background.png",
+		hover: [],
+		click: "",
+		dev: false
+	},
+	{
+		x: -3.5d,
+		y: -0.5d,
+		width: 1.0d,
+		height: 1.0d,
+		rotation: 0.0d,
+		image: "quests:vk.png",
+		hover: [
+			"Наша группа ВКонтакте",
+			"Our VK Group"
+		],
+		click: "https://vk.com/liberator_games",
+		dev: false
+	},
+	{
+		x: -2.5d,
+		y: -0.5d,
+		width: 1.0d,
+		height: 1.0d,
+		rotation: 0.0d,
+		image: "quests:discord.png",
+		hover: [
+			"Наш Discord",
+			"Our Discord"
+		],
+		click: "https://lgame.tech/discord",
+		dev: false
+	}]
+}

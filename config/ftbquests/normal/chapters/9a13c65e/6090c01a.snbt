@@ -1,0 +1,27 @@
+{
+	x: -2.5d,
+	y: 9.0d,
+	text: [
+		"{oilcraft.9a13c65e.6090c01a.text.0}"
+	],
+	dependencies: [
+		"03b5d716"
+	],
+	tasks: [{
+		uid: "8fb7af25",
+		type: "item",
+		items: [{
+			item: "minecraft:bucket"
+		}]
+	}],
+	rewards: [{
+		uid: "125d2fbd",
+		type: "item",
+		item: "minecraft:bucket"
+	},
+	{
+		uid: "f8dfcce8",
+		type: "xp",
+		xp: 6
+	}]
+}

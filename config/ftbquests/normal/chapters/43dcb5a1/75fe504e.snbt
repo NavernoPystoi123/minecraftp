@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.75fe504e.title}",
+	icon: "primal:emerald_knapp",
+	x: 3.0d,
+	y: -3.5d,
+	description: "{oilcraft.43dcb5a1.75fe504e.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"4b38aa04"
+	],
+	tasks: [{
+		uid: "689195f8",
+		type: "stat",
+		stat: "stat.tradedWithVillager",
+		value: 10
+	}],
+	rewards: [{
+		uid: "311bfbba",
+		type: "xp",
+		xp: 50
+	}]
+}

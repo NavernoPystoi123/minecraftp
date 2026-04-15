@@ -1,0 +1,77 @@
+{
+	title: "{oilcraft.c8a11b84.2a7dcf07.title}",
+	x: 5.5d,
+	y: 2.5d,
+	text: [
+		"{oilcraft.c8a11b84.2a7dcf07.text.0}"
+	],
+	dependencies: [
+		"efb748d6"
+	],
+	tasks: [{
+		uid: "3bb8b4cb",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 26L
+	},
+	{
+		uid: "504a5061",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 1 8"
+		}],
+		count: 15L
+	},
+	{
+		uid: "026307bf",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:storage 1 8"
+		}],
+		count: 9L
+	},
+	{
+		uid: "3ec314c0",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	},
+	{
+		uid: "e26c9491",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 4"
+		}],
+		count: 9L
+	},
+	{
+		uid: "7c6d96ab",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 5"
+		}],
+		count: 5L
+	},
+	{
+		uid: "0c10e5d4",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 7"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "1ddedc78",
+		type: "item",
+		item: "immersiveengineering:metal 1 8",
+		count: 18
+	},
+	{
+		uid: "36c55daf",
+		type: "xp",
+		xp: 21
+	}]
+}

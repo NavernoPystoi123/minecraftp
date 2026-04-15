@@ -1,0 +1,46 @@
+Примечание для разработчиков (rus)
+Developer Note (eng)
+
+
+
+[Русский]
+Сборка OIL Craft была создана LGame Studio
+
+Вы можете посетить наш VK или Discord,
+или зайти на наш сайт.
+
+Группа VK: https://vk.com/liberator_games
+Discord Сервер: https://discord.com/invite/Jbe3njhShS
+Наш сайт: http://lgame.tech
+
+Мы будем благодарны если вы оставите отзыв
+об этой сборке, это поможет нашему развитию,
+если вы нашли ошибку, просим сообщить об этом
+в группу VK или Discord.
+
+Вы можете использовать любые материалы
+из этой сборки для обучения, но не для того
+чтобы присваивать их себе, это касается
+и скриптов в папке "scripts".
+
+
+
+[English]
+The OIL Craft build was created by LGame Studio
+
+You can visit our VK or Discord,
+or visit our website.
+
+VK group: https://vk.com/liberator_games
+Discord Server: https://discord.com/invite/Jbe3njhShS
+Our website: http://lgame.tech
+
+We would be grateful if you leave a review.
+about this modpack, it will help our
+development, if you find an error, please
+report it to the VK or Discord group.
+
+You can use any materials
+from this modpack for learning, but not for
+that to assign them to yourself, it concerns
+and scripts in the "scripts" folder.

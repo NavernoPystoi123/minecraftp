@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.de6287c0.title}",
+	icon: "minecraft:clock",
+	x: -0.5d,
+	y: 0.5d,
+	description: "{oilcraft.43dcb5a1.de6287c0.description}",
+	text: [
+		"{oilcraft.43dcb5a1.de6287c0.text.0}"
+	],
+	dependencies: [
+		"a456ca8c"
+	],
+	tasks: [{
+		uid: "fd73ba63",
+		type: "stat",
+		stat: "stat.playOneMinute",
+		value: 1728000
+	}],
+	rewards: [{
+		uid: "cefa43db",
+		type: "xp",
+		xp: 600
+	}]
+}

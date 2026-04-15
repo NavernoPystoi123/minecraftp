@@ -1,0 +1,28 @@
+{
+	x: 2.5d,
+	y: 1.5d,
+	text: [
+		"{oilcraft.54057756.7d66b41f.text.0}"
+	],
+	dependencies: [
+		"1d4e3ff4"
+	],
+	tasks: [{
+		uid: "412f8c9a",
+		type: "item",
+		items: [{
+			item: "betterwithmods:cooking_pot 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "e77d4afd",
+		type: "item",
+		item: "forgecraft:ironingotball",
+		count: 3
+	},
+	{
+		uid: "8ce114dc",
+		type: "xp",
+		xp: 6
+	}]
+}

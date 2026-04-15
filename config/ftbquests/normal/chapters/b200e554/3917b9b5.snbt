@@ -1,0 +1,29 @@
+{
+	x: 9.5d,
+	y: -6.5d,
+	text: [
+		"{oilcraft.b200e554.3917b9b5.text.0}"
+	],
+	dependencies: [
+		"b3b47990"
+	],
+	tasks: [{
+		uid: "8e7017c9",
+		type: "item",
+		items: [{
+			item: "primal:torch_wood"
+		}],
+		count: 12L
+	}],
+	rewards: [{
+		uid: "17f1d357",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "082e2e66",
+		type: "item",
+		item: "minecraft:coal",
+		count: 4
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	x: 8.0d,
+	y: -6.5d,
+	text: [
+		"{oilcraft.b200e554.b3b47990.text.0}"
+	],
+	dependencies: [
+		"90b60b99"
+	],
+	tasks: [{
+		uid: "0827551b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "charcoal",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any charcoal"
+				}
+			}
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "dedfe561",
+		type: "xp",
+		xp: 2
+	},
+	{
+		uid: "4cd2f68a",
+		type: "item",
+		item: "geolosys:cluster",
+		count: 4
+	}]
+}

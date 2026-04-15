@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.c8a11b84.f9cd01ea.title}",
+	x: 9.5d,
+	y: 3.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"d8140587"
+	],
+	tasks: [{
+		uid: "01fb22a3",
+		type: "checkmark",
+		title: "Постройте штанговый насос, и добывайте нефть"
+	}],
+	rewards: [{
+		uid: "d208e5da",
+		type: "xp",
+		xp: 1
+	}]
+}

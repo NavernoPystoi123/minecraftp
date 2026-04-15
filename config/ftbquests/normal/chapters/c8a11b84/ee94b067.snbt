@@ -1,0 +1,67 @@
+{
+	title: "{oilcraft.c8a11b84.ee94b067.title}",
+	x: 10.5d,
+	y: 2.0d,
+	text: [
+		"{oilcraft.c8a11b84.ee94b067.text.0}"
+	],
+	dependencies: [
+		"f9cd01ea"
+	],
+	tasks: [{
+		uid: "bd1db365",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 55L
+	},
+	{
+		uid: "7b52d7b5",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 1 9"
+		}],
+		count: 60L
+	},
+	{
+		uid: "a0986567",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1 1 6"
+		}],
+		count: 17L
+	},
+	{
+		uid: "1a7ffe57",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 5"
+		}],
+		count: 4L
+	},
+	{
+		uid: "266d7a87",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "06a30cfe",
+		type: "item",
+		item: "immersiveengineering:metal 1 8",
+		count: 18
+	},
+	{
+		uid: "6162e581",
+		type: "item",
+		item: "forgecraft:ironingotball",
+		count: 18
+	},
+	{
+		uid: "516f3e31",
+		type: "xp",
+		xp: 15
+	}]
+}

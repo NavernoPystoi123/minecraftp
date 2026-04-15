@@ -1,0 +1,23 @@
+{
+	x: 2.5d,
+	y: -7.0d,
+	shape: "octagon",
+	text: [
+		"{oilcraft.54057756.68c62c86.text.0}"
+	],
+	dependencies: [
+		"43630295",
+		"c9390f22"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "13926b8f",
+		type: "checkmark",
+		title: "Радуйся и прыгай, но впереди..."
+	}],
+	rewards: [{
+		uid: "d6d22f38",
+		type: "xp",
+		xp: 60
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.20d41dfd.title}",
+	x: 1.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.20d41dfd.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "ac00f4ee",
+		type: "kill",
+		entity: "twilightforest:kobold",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "8f2e235a",
+		type: "xp",
+		xp: 40
+	}]
+}

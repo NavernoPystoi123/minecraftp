@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.0d6384a4.title}",
+	x: -3.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.0d6384a4.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "965c9591",
+		type: "kill",
+		entity: "twilightforest:minotaur",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "6c3a4b91",
+		type: "xp",
+		xp: 40
+	}]
+}

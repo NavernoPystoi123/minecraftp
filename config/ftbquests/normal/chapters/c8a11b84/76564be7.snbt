@@ -1,0 +1,17 @@
+{
+	x: 10.5d,
+	y: 0.5d,
+	dependencies: [
+		"ee94b067"
+	],
+	tasks: [{
+		uid: "7f8bf045",
+		type: "checkmark",
+		title: "Постройте колонну"
+	}],
+	rewards: [{
+		uid: "a5e94228",
+		type: "xp",
+		xp: 1
+	}]
+}

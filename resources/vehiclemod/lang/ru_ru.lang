@@ -1,0 +1,169 @@
+itemGroup.tabVehicle=MrCrayfish's Vehicle Mod
+
+vehicle.engine_type.small.name=Малый двигатель
+vehicle.engine_type.large.name=Большой двигатель
+vehicle.engine_type.electric.name=Электрический двигатель
+
+vehicle.engine_tier.wood.name=Деревянный уровень
+vehicle.engine_tier.stone.name=Каменный уровень
+vehicle.engine_tier.iron.name=Железный уровень
+vehicle.engine_tier.gold.name=Золотой уровень
+vehicle.engine_tier.diamond.name=Алмазный уровень
+vehicle.engine_info.acceleration=Ускорение
+vehicle.engine_info.additional_max_speed=Дополнительная макс. скорость
+vehicle.engine_info.fuel_consumption=Потребление топлива
+
+vehicle.wheel_type.stock.name=Стоковое
+vehicle.wheel_type.sports.name=Спортивное
+vehicle.wheel_type.racing.name=Гоночное
+vehicle.wheel_type.off_road.name=Внедорожное
+vehicle.wheel_type.snow.name=Зимнее
+vehicle.wheel_type.all_terrain.name=Вседорожное
+vehicle.wheel_type.plastic.name=Пластиковое
+
+item.vehicle.small_engine.name=Маленький двигатель
+item.vehicle.large_engine.name=Большой двигатель
+item.vehicle.electric_engine.name=Электрический двигатель
+item.vehicle.spray_can.name=Баллончик с распылителем
+item.vehicle.spray_can.info =Используйте этот аэрозольный баллончик для покраски транспортных средств. Чтобы добавить цвет баллончику, скомбинируйте его с одним или несколькими красителями на верстаке. Вы также можете пополнить баллончики с распылителем, поместив их с нецветным баллончиком на верстак.
+item.vehicle.spray_can.empty=Без цвета
+item.vehicle.jerry_can.name=канистра
+item.vehicle.jerry_can.info=Используйте эту канистру для транспортировки и заправки автомобилей топливом. Он может вместить 5 ведер Топлива.
+item.vehicle.jerry_can.fuel=Топливо: %s
+item.vehicle.industrial_jerry_can.name=Промышленная канистра
+item.vehicle.industrial_jerry_can.info=Используйте эту промышленную канистру для транспортировки и заправки автомобилей топливом. Он может вместить 15 ведер Топлива.
+item.vehicle.industrial_jerry_can.fuel=Топливо: %s
+item.vehicle.wrench.name=Гаечный ключ
+item.vehicle.key.name=Ключ
+item.vehicle.panel.name=Панель
+item.vehicle.wheel.name=Колесо
+item.vehicle.tow_bar.name=Буксировочное устройство
+item.vehicle.go_kart_steering_wheel.nam =Рулевое колесо
+item.vehicle.handle_bar.name=Ручка для ручек
+item.vehicle.hammer.name=Молоток
+
+tile.vehicle.traffic_cone.name=Конус движения
+tile.vehicle.boost_pad.name=Пусковая площадка
+tile.vehicle.boost_ramp.name=Ускорение рампы
+tile.vehicle.steep_boost_ramp.nam =Крутая рампа ускорения
+tile.vehicle.gas_pump.name=Газовый насос
+tile.vehicle.fluid_extractor.name=Экстрактор жидкости
+tile.vehicle.fluid_mixer.name=Смеситель жидкости
+tile.vehicle.fluid_pipe.name=Трубка для жидкости
+tile.vehicle.fluid_pump.name=Насос для жидкости
+tile.vehicle.fuel_drum.name=Топливная бочка
+tile.vehicle.industrial_fuel_drum.name=Промышленная топливная бочка
+tile.vehicle.vehicle_crate.name=Ящик для техники
+tile.vehicle.workstation.name=Рабочая станция
+tile.vehicle.jack.name=Домкрат
+
+fluid.fuelium=Топлиум
+fluid.ender_sap=Сок Эндера
+fluid.blaze_juice=Сок Ифрита
+
+container.fluid_extractor=Экстрактор жидкости
+container.fluid_mixer=Миксер жидкости
+container.edit_vehicle.window_help=Нажмите, чтобы переместить и повернуть
+
+vehicle.info_help=Удерживайте SHIFT для деталей
+tile.vehicle.boost_pad.info=Двигайтесь по этой ускорительной площадке, чтобы увеличить скорость своего автомобиля!
+tile.vehicle.boost_ramp.info=Двигайтесь по этому ускорительному пандусу, чтобы повысить скорость своего автомобиля и отправить его в полет!
+tile.vehicle.steep_boost_ramp.info=Двигайтесь по крутому пандусу, чтобы увеличить скорость своего автомобиля и отправить его высоко в воздух!
+tile.vehicle.traffic_cone.info=Используйте этот конус с его дополнительной высотой столкновения для блокировки транспортных средств. Также может использоваться как шляпа!
+tile.vehicle.fluid_pipe.info=Используйте эту трубу для транспортировки жидкостей. Серая линия на трубе указывает направление движения. Жидкость должна быть изначально закачана с помощью жидкостного насоса или любого другого совместимого насоса, чтобы всё работало. Трубу можно отключить прямым редстоун сигналом.
+tile.vehicle.fluid_pump.info=Используйте этот насос для извлечения жидкости из любого совместимого хранилища жидкости в трубу или другое хранилище жидкости. Чтобы помпа работала, она должна питаться напрямую от редстоуна.
+tile.vehicle.fuel_drum.info=Эту топливную бочку можно использовать для хранения топлиума или любой другой жидкости. Она очень взрывоопасна, поэтому держите подальше от огня.
+tile.vehicle.vehicle_crate.info=Ящик, содержащий %s. Чтобы открыть ящик, просто с гаечным ключом нажмите на верхнюю часть ПКМ.
+
+entity.vehicle.lawn_mower.name=Газонокосилка
+entity.vehicle.mini_bike.name=Мини велосипед
+entity.vehicle.shopping_cart.name=Тележка
+entity.vehicle.speed_boat.name=Скоростной катер
+entity.vehicle.bath.name=Ванна
+entity.vehicle.bumper_car.name=Бамперная машинка
+entity.vehicle.aluminum_boat.name=Алюминиевая лодка
+entity.vehicle.dune_buggy.name=Пустынный багги
+entity.vehicle.sofacopter.name=Диванокоптер
+entity.vehicle.smart_car.name=Умная машина
+entity.vehicle.couch.name=Сиденье
+entity.vehicle.moped.name=Мопед
+entity.vehicle.off_roader.name=Внедорожник
+entity.vehicle.sports_plane.name=Спортивный самолет
+entity.vehicle.golf_cart.name=Машина для гольфа
+entity.vehicle.go_kart.name=Карт
+entity.vehicle.jet_ski.name=Гидроцикл
+entity.vehicle.trailer.name=Автомобильный прицеп
+entity.vehicle.atv.name=Квадроцикл
+entity.vehicle.storage_trailer.name=Прицеп для хранения
+entity.vehicle.seeder_trailer.name=Прицеп-сеялка
+entity.vehicle.fertilizer_trailer.name=Прицеп-удобритель
+entity.vehicle.fluid_trailer.name=Прицеп для жидкости
+entity.vehicle.tractor.name=Трактор
+entity.vehicle.mini_bus.name=Микроавтобус
+entity.vehicle.dirt_bike=Мотоцикл-внедорожник
+
+vehicle.config.title=MrCrayfish's Vehicle Mod Config
+vehicle.config.client=Клиент
+Vehicle.config.client.tooltip=Конфигурации только для клиента
+vehicle.config.client.debug=Отладка
+vehicle.config.client.debug.tooltip=Параметры конфигурации для отладки транспортных средств
+vehicle.config.client.debug.render_outlines=Визуализация контуров транспортных средств
+Vehicle.config.client.debug.render_outlines.tooltip Если true, визуализирует контур всех элементов модели автомобиля. Полезно для отладки взаимодействий.
+Vehicle.config.client.debug.raytracer.continuous_reload=Перезагружать Raytracer каждый тик
+vehicle.config.client.debug.raytracer.continuous_reload.tooltip=Если true, трассировщик лучей будет перезагружаться каждый тик.
+vehicle.config.client.interaction=Взаимодействие
+vehicle.config.client.interaction.tooltip=Параметры конфигурации для взаимодействия с автомобилем
+vehicle.config.client.interaction.left_click Щелчок левой кнопкой мыши включен
+Vehicle.config.client.interaction.left_click.tooltip=Если true, трассировка лучей будет выполняться на ближайших транспортных средствах при щелчке левой кнопкой мыши, а не при щелчке правой кнопкой мыши. Это позволяет повредить / сломать человека при нажатии в любом месте на нем, а не только на его ограничивающей рамке.
+vehicle.config.client.display Показать
+vehicle.config.client.display.tooltip=Настроить элементы HUD
+vehicle.config.client.display.speedometer=Показать спидометр
+Vehicle.config.client.display.speedometer.tooltip=Если true, отображает спидометр на HUD при вождении автомобиля
+vehicle.config.client.display.auto_perspective=Автоперспектива
+vehicle.config.client.display.auto_perspective.tooltip=Если true, автоматически переключается на вид от третьего лица при установке транспортных средств
+vehicle.config.client.display.workstation_animation=Анимация рабочей станции
+Vehicle.config.client.display.workstation_animation.tooltip=Если true, анимация выполняется во время езды на велосипеде транспортных средств на рабочей станции
+vehicle.config.client.controller=Контроллер
+Vehicle.config.client.controller.tooltip=Параметры конфигурации для поддержки контроллера (требуется установка Controllable)
+vehicle.config.client.controller.use_triggers=Использовать триггеры
+Vehicle.config.client.controller.use_triggers.tooltip=Если true, будет использовать триггеры на контроллере для управления ускорением транспортного средства.
+
+vehicle.config.server=Сервер
+Vehicle.config.server.toolti  Конфигурации только для сервера
+vehicle.config.server.fuel_enabled Топливо включено
+vehicle.config.server.fuel_enabled.tooltip Если true, транспортным средствам потребуется топливо для их движения.
+vehicle.config.server.vehicle_damage Повреждение автомобиля
+Vehicle.config.server.vehicle_damage.tooltip Если true, транспортные средства получат повреждения.
+vehicle.config.server.trailer_detach_threshold Пороговое значение прицепного отсоединения
+Vehicle.config.server.trailer_detach_threshold.tooltip=Расстояние до отрыва прицепа от транспортного средства
+vehicle.config.server.trailer_sync_cooldown=Время восстановления синхронизации прицепа
+vehicle.config.server.trailer_sync_cooldown.tooltip=Количество тиков для ожидания перед синхронизацией данных с клиентами о соединении прицепа. Это важно для плавного движения прицепа на стороне клиента.
+Vehicle.config.server.trailer_inventory_sync_cooldown Перезарядка синхронизации инвентаря трейлера
+vehicle.config.server.trailer_inventory_sync_cooldown.tooltip=Количество тиков для ожидания перед синхронизацией инвентаря трейлера с отслеживающими клиентами. Если установлено значение 0 или меньше, инвентаризация не будет синхронизироваться и будет экономиться на использовании сети.
+vehicle.config.server.pick_up_vehicles=Пикап
+vehicle.config.server.pick_up_vehicles.tooltip=Позволяет игрокам подбирать автомобили, приседая и щелкая правой кнопкой мыши
+vehicle.config.server.max_hose_distance=Максимальное расстояние шланга
+Vehicle.config.server.max_hose_distance.tooltip=Максимальное расстояние до разрыва шланга от бензонасоса или шланга для жидкости
+
+vehicle.chat.pump.power=§bРежим мощности:§r %s
+vehicle.chat.pump.power.off=требуется отключения сигнала
+vehicle.chat.pump.power.on=требуется включение сигнала
+vehicle.chat.pump.power.always=всегда активный
+
+vehicle.status.invalid_owner=Вы не владелец этого автомобиля
+vehicle.status.key_added=Автомобиль успешно заблокирован этим ключом
+vehicle.status.key_created=Ключ успешно привязан к транспортному средству
+vehicle.status.not_lockable=Этот автомобиль не может быть заблокирован
+vehicle.status.key_invalid=Этот ключ не подходит для этого автомобиля
+vehicle.status.key_removed=Автомобиль больше не заблокирован
+
+vehicle.tooltip.optional=Необязательно
+Vehicle.tooltip.required=Требуется
+vehicle.tooltip.not_applicable=Не применимо
+vehicle.tooltip.paint_color=Цвет краски
+vehicle.tooltip.engine=Двигатель
+Vehicle.tooltip.wheels=Колеса
+
+key.categories.vehicle=MrCrayfish's Vehicle Mod
+key.vehicle.horn=Гудок
+key.vehicle.cycle_seats=Велосипедные сиденья

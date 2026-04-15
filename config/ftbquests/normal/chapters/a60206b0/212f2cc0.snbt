@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.a60206b0.212f2cc0.title}",
+	x: 2.5d,
+	y: -7.0d,
+	text: [
+		"{oilcraft.a60206b0.212f2cc0.text.0}"
+	],
+	dependencies: [
+		"e0143af6"
+	],
+	tasks: [{
+		uid: "5c9f01de",
+		type: "item",
+		items: [{
+			item: "geolosys:cluster 1 2"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "8dd3a91a",
+		type: "item",
+		item: "geolosys:cluster 1 2",
+		count: 2
+	},
+	{
+		uid: "0f7a5bc7",
+		type: "xp",
+		xp: 2
+	}]
+}

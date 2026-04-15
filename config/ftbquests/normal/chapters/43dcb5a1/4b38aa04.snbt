@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.4b38aa04.title}",
+	icon: "primal:emerald_point",
+	x: 3.0d,
+	y: -2.5d,
+	description: "{oilcraft.43dcb5a1.4b38aa04.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"539c7255"
+	],
+	tasks: [{
+		uid: "295c5c63",
+		type: "stat",
+		stat: "stat.tradedWithVillager",
+		value: 1
+	}],
+	rewards: [{
+		uid: "b8101365",
+		type: "xp",
+		xp: 10
+	}]
+}

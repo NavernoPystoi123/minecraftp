@@ -1,0 +1,27 @@
+{
+	x: 0.5d,
+	y: 10.0d,
+	text: [
+		"{oilcraft.9a13c65e.6affcf61.text.0}"
+	],
+	dependencies: [
+		"568ab695"
+	],
+	tasks: [{
+		uid: "746dc727",
+		type: "item",
+		items: [{
+			item: "minecraft:hopper"
+		}]
+	}],
+	rewards: [{
+		uid: "e67d6af6",
+		type: "item",
+		item: "minecraft:hopper"
+	},
+	{
+		uid: "781e7076",
+		type: "xp",
+		xp: 6
+	}]
+}

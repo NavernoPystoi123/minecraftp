@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.8e20808f.title}",
+	x: -3.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.8e20808f.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "53986432",
+		type: "kill",
+		entity: "twilightforest:helmet_crab",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "c3227fb9",
+		type: "xp",
+		xp: 40
+	}]
+}

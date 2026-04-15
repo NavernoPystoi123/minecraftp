@@ -1,0 +1,25 @@
+{
+	title: "{oilcraft.43dcb5a1.21423c10.title}",
+	icon: "minecraft:skull 1 1",
+	x: 11.5d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.21423c10.description}",
+	text: [
+		"{oilcraft.43dcb5a1.21423c10.text.0}"
+	],
+	dependencies: [
+		"bf725f66"
+	],
+	size: 1.3d,
+	tasks: [{
+		uid: "0c90bb14",
+		type: "kill",
+		entity: "minecraft:wither",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "23df5c7f",
+		type: "xp",
+		xp: 1200
+	}]
+}

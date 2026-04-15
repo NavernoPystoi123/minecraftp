@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.20ce7038.title}",
+	icon: "minecraft:water_bucket",
+	x: 2.0d,
+	y: -3.5d,
+	description: "{oilcraft.43dcb5a1.20ce7038.description}",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "e294927a",
+		type: "stat",
+		stat: "stat.diveOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "0a6c3dae",
+		type: "xp",
+		xp: 1
+	}]
+}

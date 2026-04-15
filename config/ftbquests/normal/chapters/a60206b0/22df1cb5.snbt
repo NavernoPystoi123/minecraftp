@@ -1,0 +1,29 @@
+{
+	x: 3.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.a60206b0.22df1cb5.text.0}"
+	],
+	dependencies: [
+		"37dddc98"
+	],
+	tasks: [{
+		uid: "87a68e46",
+		type: "item",
+		title: "Водяные колеса",
+		items: [{
+			item: "immersiveengineering:wooden_device1"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "6780198f",
+		type: "item",
+		item: "minecraft:water_bucket"
+	},
+	{
+		uid: "6eb9842f",
+		type: "xp",
+		xp: 6
+	}]
+}

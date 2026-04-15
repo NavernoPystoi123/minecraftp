@@ -1,0 +1,28 @@
+{
+	x: -1.5d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.a60206b0.ed609eaf.text.0}"
+	],
+	dependencies: [
+		"88c71069"
+	],
+	tasks: [{
+		uid: "a326e9e6",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1 1 13"
+		}]
+	}],
+	rewards: [{
+		uid: "42e7ff7f",
+		type: "item",
+		item: "rustic:fertile_soil",
+		count: 6
+	},
+	{
+		uid: "34a7fabf",
+		type: "xp",
+		xp: 6
+	}]
+}

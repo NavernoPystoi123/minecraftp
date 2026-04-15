@@ -1,0 +1,27 @@
+{
+	x: 5.5d,
+	y: 0.0d,
+	text: [
+		"{oilcraft.54057756.d30c64b3.text.0}"
+	],
+	dependencies: [
+		"e4ed50f1"
+	],
+	tasks: [{
+		uid: "9ce2e7dc",
+		type: "item",
+		items: [{
+			item: "betterwithmods:single_machine 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "c4a9c2a6",
+		type: "item",
+		item: "betterwithmods:material"
+	},
+	{
+		uid: "537c3faf",
+		type: "xp",
+		xp: 6
+	}]
+}

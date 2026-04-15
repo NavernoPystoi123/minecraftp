@@ -1,0 +1,433 @@
+ftbquests=FTB Квесты
+
+tile.ftbquests.screen.missing_data=Сломанный Блок / отсутствуют Данные!
+tile.ftbquests.screen.name=Экран Задачи
+tile.ftbquests.screen.task_index=Указатель задач
+tile.ftbquests.screen.size=Размер
+tile.ftbquests.screen.skin=Скин
+tile.ftbquests.screen.indestructible=Нерушимый
+tile.ftbquests.screen.input_only=Только Ввод
+tile.ftbquests.screen.input_mode_icon=Значок Режима Ввода
+tile.ftbquests.screen.fullscreen=Полноэкранный
+tile.ftbquests.screen.hide_icons=Спрятать Иконки
+
+tile.ftbquests.progress_detector.name=Прогресс Квестов
+tile.ftbquests.progress_detector.object=Объект ID
+tile.ftbquests.progress_detector.level=Выход Уровня
+
+tile.ftbquests.barrier.name=Барьер квеста
+tile.ftbquests.barrier.object=Объект ID
+
+tile.ftbquests.detector.task=Задача
+tile.ftbquests.detector.notifications=Уведомление
+
+tile.ftbquests.detector.redstone.name=Детектор Редстоуна
+tile.ftbquests.detector.redstone.required_redstone=Требуемый уровень Редстоуна
+
+tile.ftbquests.detector.player.name=Детектор Игрока
+tile.ftbquests.detector.player.radius=Радиус
+tile.ftbquests.detector.player.offset_y=Смещение по Y
+tile.ftbquests.detector.player.height=Высота
+
+tile.ftbquests.progress_screen.name=Экран Прогресса
+
+tile.ftbquests.chest.name=Квестовый Сундук
+tile.ftbquests.chest.transfer_all=Автоматически перемещать все предметы
+tile.ftbquests.chest.input=Входной Слот
+tile.ftbquests.chest.input_desc=Положите предметы сюда, что бы завершить квест
+tile.ftbquests.chest.output=Выходной Слот
+tile.ftbquests.chest.output_desc=Награды Появятся Здесь
+tile.ftbquests.chest.deprecated=Этот блок устарел! Используйте сборщик наград и экран прогресса!
+
+tile.ftbquests.loot_crate_storage.name=Хранение Ящиков с Добычей
+tile.ftbquests.loot_crate_opener.name=Открывалка Ящиков с Добычей
+tile.ftbquests.loot_crate_opener.rightclick=Хранящиеся Предметы: %d
+tile.ftbquests.reward_collector.name=Сборщик наград
+tile.ftbquests.reward_collector.tooltip=Собирает награды за повторяющиеся квесты
+
+item.ftbquests.book.name=Книга Квестов
+item.ftbquests.book.tooltip=Правый клик, чтобы открыть окно квеста
+item.ftbquests.book.disabled=Интерфейс Книги Квестов Выключен!
+item.ftbquests.lootcrate.name=Ящик с Добычей
+item.ftbquests.lootcrate.tooltip_1=Правый клик для открытия
+item.ftbquests.lootcrate.tooltip_2=Крадясь правым кликом для открытия всего в руке
+item.ftbquests.custom_icon.name=Собственное Изображение
+item.ftbquests.custom_icon.tooltip=Правый клик, чтобы установить значок и использовать этот предмет из инвентаря как значок в квестах.
+
+ftbquests.rarity.common=Обычная
+ftbquests.rarity.uncommon=Необычная
+ftbquests.rarity.rare=Редкая
+ftbquests.rarity.epic=Эпическая
+ftbquests.rarity.legendary=Легендарная
+
+ftbquests.raymatcher.block_id=Блок ID
+ftbquests.raymatcher.block_entity_id=Заблокировать Объект ID
+ftbquests.raymatcher.block_entity_class=Заблокировать Класс Объекта
+ftbquests.raymatcher.entity_id=Объект ID
+ftbquests.raymatcher.entity_class=Класс Объекта
+
+itemGroup.ftbquests=FTB Квесты
+sidebar_button.ftbquests.quests=Квесты
+sidebar_button.ftbquests.quests.no_team=Зайдите в команду для выполнения квеста!
+key.ftbquests.quests=Открыть Квесты!
+
+ftbquests.unnamed=Без Имени
+ftbquests.team=Команда
+ftbquests.progress=Прогресс
+ftbquests.title=Заголовок
+ftbquests.title.tooltip=Собественный Заголовок
+ftbquests.icon=Значок
+ftbquests.icon.tooltip=Собственный Значок
+ftbquests.tags=Теги
+ftbquests.tags.tooltip=Используется для тем и событий KubeJS
+ftbquests.completion_command=Команда завершения
+ftbquests.dependencies=Зависимости
+ftbquests.dependency=Линия
+
+ftbquests.null=Пусто
+ftbquests.disable_completion_toast=Отключить тост за завершение
+ftbquests.file=Файл
+ftbquests.file.completed=Все квесты завершены!
+ftbquests.file.allow_take_quest_blocks=Разрешить брать квестовые блоки
+ftbquests.file.allow_take_quest_blocks.tooltip=Разрешить получение блоков квестов из графического интерфейса квестов
+ftbquests.file.emergency_items=Запасные Предметы
+ftbquests.file.emergency_items_cooldown=Перезарядка Запасных Предметов
+ftbquests.file.emergency_items_cooldown.tooltip=Таймер восстановления для запасных предметов.
+ftbquests.file.defaults=По умолчанию
+ftbquests.file.defaults.reward_team=Награда 'Командная награда'
+ftbquests.file.defaults.consume_items=Задача «Потребление предметов»
+ftbquests.file.defaults.autoclaim_rewards=Награда «Автопретензия»
+ftbquests.file.defaults.quest_shape=Форма задания
+ftbquests.file.defaults.quest_disable_jei=Квест «Отключить рецепт JEI»
+ftbquests.file.drop_loot_crates=Сущности сбрасывают ящики с добычей
+ftbquests.file.loot_crate_no_drop=Пустой ящик с добычей сущности
+ftbquests.file.disable_gui=Отключить графический интерфейс
+ftbquests.file.full_screen_quest_view=Полноэкранный просмотр квеста
+ftbquests.file.grid_scale=Масштаб сетки
+
+ftbquests.loot.entitydrops=Добыча с Существ
+ftbquests.loot.entitytype.passive=Пассивный
+ftbquests.loot.entitytype.monster=Монстр
+ftbquests.loot.entitytype.boss=Босс
+
+ftbquests.chapter=Глава
+ftbquests.chapters=Главы
+ftbquests.chapter.completed=Глава завершена!
+ftbquests.chapter.subtitle=Субтитры
+ftbquests.chapter.always_invisible+Всегда невидимый
+ftbquests.chapter.group=Группа
+ftbquests.chapter.default_quest_shape=Форма задания по умолчанию
+
+ftbquests.chapter.image=Изображение
+ftbquests.chapter.image.x=X
+ftbquests.chapter.image.y=Y
+ftbquests.chapter.image.width=Ширина
+ftbquests.chapter.image.height=Высота
+ftbquests.chapter.image.rotation=Вращение
+ftbquests.chapter.image.image=Изображение
+ftbquests.chapter.image.hover=Текст при наведении курсора
+ftbquests.chapter.image.click=Щелкните
+ftbquests.chapter.image.dev=Отображается только в режиме редактирования
+
+tbquests.quest=Квест
+ftbquests.quests=Квесты
+ftbquests.quest.completed=Квест завершен!
+ftbquests.quest.subtitle=Субтитры
+ftbquests.quest.description=Описание
+ftbquests.quest.x=X
+ftbquests.quest.y=Y
+ftbquests.quest.size=Размер
+ftbquests.quest.hide=Скрыть квест, пока не станут видны зависимости
+ftbquests.quest.shape=Форма
+ftbquests.quest.shape.default=По умолчанию
+ftbquests.quest.shape.circle=Круг
+ftbquests.quest.shape.square=Квадрат
+ftbquests.quest.shape.diamond=Алмаз
+ftbquests.quest.shape.rsquare=Скругленный квадрат
+ftbquests.quest.shape.pentagon=Пентагон
+ftbquests.quest.shape.hexagon=Шестиугольник
+ftbquests.quest.shape.octagon=восьмиугольник
+ftbquests.quest.shape.heart=Сердце
+ftbquests.quest.shape.gear=Снаряжение
+ftbquests.quest.can_repeat=Может повторяться
+ftbquests.quest.optional=Необязательно
+ftbquests.quest.tasks_ignore_dependencies=Задачи игнорируют зависимости
+ftbquests.quest.tasks_ignore_dependencies.tooltip=Разрешить запускать задачи без завершения зависимостей
+ftbquests.quest.dependency_requirement=Требование зависимости
+ftbquests.quest.dependency_requirement.tooltip=Игнорируется, если минимальное количество требуемых зависимостей> 0
+ftbquests.quest.dependency_requirement.all_completed=Все завершено
+ftbquests.quest.dependency_requirement.one_completed=Один завершен
+ftbquests.quest.dependency_requirement.all_started=Все начато
+ftbquests.quest.dependency_requirement.one_started=Один запуск
+ftbquests.quest.guide_page=Страница руководства
+ftbquests.quest.custom_click=Пользовательский клик
+ftbquests.quest.hide_dependency_lines=Скрыть строки зависимостей
+ftbquests.quest.min_required_dependencies=Минимум требуемых зависимостей
+ftbquests.quest.min_required_dependencies.tooltip=Если вы установите значение больше 0, он станет квестом ИЛИ, где для его разблокировки требуется только определенное количество зависимостей
+ftbquests.quest.hide_text_until_complete=Скрыть текст до завершения квеста
+ftbquests.quest.disable_jei=Отключить рецепт JEI
+ftbquests.quest.min_width=Мин. ширина открытого окна квеста
+ftbquests.quest.or_tasks=ИЛИ Логика задачи
+
+ftbquests.gui.edit_file=Редактировать файл
+ftbquests.gui.save_as_file=Сохранить как файл
+ftbquests.gui.export_spreadsheet=Экспорт электронной таблицы
+ftbquests.gui.saved_as_file=Сохранено как% s
+ftbquests.gui.error=Ошибка!
+ftbquests.gui.add_reward_all=Добавить награду всем
+ftbquests.gui.select_quest_object=Выбрать объект квеста
+ftbquests.gui.select_task_type=Выберите тип задачи
+ftbquests.gui.select_reward_type=Выберите тип награды
+ftbquests.gui.reset_progress=Сбросить прогресс
+ftbquests.gui.reset_progress_q=Сбросить прогресс вашей команды?
+ftbquests.gui.complete_instally=Завершить мгновенно
+ftbquests.gui.complete_instantic_q=Выполнить эту задачу немедленно?
+ftbquests.gui.add_dependencies=Добавить выбранные как зависимости
+ftbquests.gui.remove_dependencies=Удалить выбранное из зависимостей
+ftbquests.gui.add_dependencies_self=Добавить как зависимость к выбранному
+ftbquests.gui.remove_dependencies_self=Удалить как зависимость от выбранного
+ftbquests.gui.copy_id=Копировать ID
+ftbquests.gui.no_tasks=Нет задач
+ftbquests.gui.no_rewards=Нет наград
+ftbquests.gui.requires=Требуется
+ftbquests.gui.required_by=Требуется
+ftbquests.gui.collect_rewards=Получите награды:% s
+ftbquests.gui.times_completed=Время выполнения
+ftbquests.gui.looping_dependencies=Зацикливание зависимостей!
+ftbquests.gui.open_in_guide=Щелкните здесь, чтобы узнать больше ...
+ftbquests.gui.wiki=Открыть вики
+ftbquests.gui.change_progress=Прогресс изменений
+ftbquests.gui.change_progress.reset=Сброс
+ftbquests.gui.change_progress.reset_deps=Сброс (+ Зависимости)
+ftbquests.gui.change_progress.complete=Завершено
+ftbquests.gui.change_progress.complete_deps=Завершено (+ Зависимости)
+ftbquests.gui.pin=Прикрепить
+ftbquests.gui.unpin=Открепить
+ftbquests.gui.autopin.on=Автоматическое закрепление: Включено
+ftbquests.gui.autopin.off=Автоматическое закрепление: отключено
+ftbquests.gui.move_to_chapter=Перейти к другой главе
+ftbquests.gui.move_tooltip=Ярлык: щелчок средней кнопкой мыши
+ftbquests.gui.reload_theme=Обновить тему
+ftbquests.gui.view_dependencies=Просмотр зависимостей
+ftbquests.gui.view_dependants=Просмотр Зависимостей
+ftbquests.gui.no_dependencies=Нет Зависимостей
+ftbquests.gui.no_dependants=Нет Зависимостей
+ftbquests.gui.edit_text=Редактировать текст
+
+ftbquests.task=Задача
+ftbquests.tasks=Задачи
+ftbquests.task.completed=Задача выполнена!
+ftbquests.task.click_to_submit=Нажмите, чтобы отправить
+ftbquests.task.auto_detected=Предметы будут обнаруживаться автоматически
+ftbquests.task.click_to_submit_all=Щелкните, чтобы отправить все элементы
+ftbquests.task.max_input=Максимальный ввод
+
+ftbquests.task.ftbquests.item=Предмет
+ftbquests.task.ftbquests.item.items=Список предметов
+ftbquests.task.ftbquests.item.count=Количество
+ftbquests.task.ftbquests.item.consume_items=Потреблять предметы
+ftbquests.task.ftbquests.item.ignore_damage=Игнорировать урон
+ftbquests.task.ftbquests.item.nbt_mode=Режим NBT
+ftbquests.task.ftbquests.item.consume_true=Потребляет предмет
+ftbquests.task.ftbquests.item.consume_false=Не потребляет предмет
+ftbquests.task.ftbquests.item.hide_valid_items=Скрыть допустимые элементы
+ftbquests.task.ftbquests.item.valid_items=Допустимые элементы:
+ftbquests.task.ftbquests.item.view_items=Щелкните, чтобы просмотреть действительные элементы
+ftbquests.task.ftbquests.item.valid_for=Допустимые элементы для%s
+ftbquests.task.ftbquests.item.click_recipe=Щелкните, чтобы просмотреть рецепт(ы)
+ftbquests.task.ftbquests.item.convert_oredict=Преобразовать в элемент рудного словаря
+ftbquests.task.ftbquests.item.only_from_crafting=Обнаруживать только при крафтинге
+
+ftbquests.task.ftbquests.fluid=Жидкость
+ftbquests.task.ftbquests.fluid.fluid=Жидкость
+ftbquests.task.ftbquests.fluid.fluid_nbt=Жидкий NBT
+ftbquests.task.ftbquests.fluid.amount=Количество
+
+ftbquests.task.ftbquests.forge_energy=Переобразовать энергию
+ftbquests.task.ftbquests.forge_energy.value=FE/RF
+ftbquests.task.ftbquests.forge_energy.text=%d FE
+
+ftbquests.task.ftbquests.custom=Пользовательский
+
+ftbquests.task.ftbquests.xp=Уровни опыта
+ftbquests.task.ftbquests.xp.value=Опыт
+ftbquests.task.ftbquests.xp.points=Очки
+ftbquests.task.ftbquests.xp.points.tooltip=Используйте очки опыта для прохождения вместо уровней. Воспользуйтесь калькулятором, чтобы узнать, какое значение должно быть.
+ftbquests.task.ftbquests.dimension=Посетить измерение
+ftbquests.task.ftbquests.biome=Посетить биом
+
+ftbquests.task.ftbquests.stat=Статистика
+ftbquests.task.ftbquests.stat.stat=Название статистики
+ftbquests.task.ftbquests.stat.value=Значение
+
+ftbquests.task.ftbquests.kill=Убить сущность
+ftbquests.task.ftbquests.kill.entity=Имя объекта
+ftbquests.task.ftbquests.kill.value=Количество
+ftbquests.task.ftbquests.kill.title=Убить:%sx %s
+
+ftbquests.task.ftbquests.location=Местоположение
+ftbquests.task.ftbquests.location.dim=Размер
+ftbquests.task.ftbquests.location.ignore_dim=Игнорировать измерение
+ftbquests.task.ftbquests.location.x=X
+ftbquests.task.ftbquests.location.y=Y
+ftbquests.task.ftbquests.location.z=Z
+ftbquests.task.ftbquests.location.w=W
+ftbquests.task.ftbquests.location.h=H
+ftbquests.task.ftbquests.location.d=D
+
+ftbquests.task.ftbquests.checkmark=Галочка
+ftbquests.task.ftbquests.advancement=Продвижение
+ftbquests.task.ftbquests.advancement.criterion=Критерии
+
+ftbquests.task.ftbquests.observation=Наблюдение
+ftbquests.task.ftbquests.observation.type=Тип
+ftbquests.task.ftbquests.observation.match=Соответствие
+ftbquests.task.ftbquests.observation.properties=Свойства
+ftbquests.task.ftbquests.observation.timer=Таймер
+
+ftbquests.task.ftbquests.interaction=Взаимодействие
+ftbquests.task.ftbquests.interaction.type=Тип
+ftbquests.task.ftbquests.interaction.match=Соответствие
+ftbquests.task.ftbquests.interaction.properties=Свойства
+
+ftbquests.task.ftbquests.buildcraft_mj=BuildCraft Energy
+ftbquests.task.ftbquests.buildcraft_mj.value=mJ
+ftbquests.task.ftbquests.buildcraft_mj.text=%d MJ
+
+ftbquests.task.ftbquests.ic2_energy=Энергия IC2
+ftbquests.task.ftbquests.ic2_energy.value=ЕС
+ftbquests.task.ftbquests.ic2_energy.text=%d EU
+
+ftbquests.task.ftbquests.botania_mana=Ботаническая мана
+ftbquests.task.ftbquests.botania_mana.value=Мана
+ftbquests.task.ftbquests.botania_mana.show_numbers=Показать числа
+ftbquests.task.ftbquests.botania_mana.text=%d маны
+
+ftbquests.task.ftbquests.emc=EMC
+
+ftbquests.task.ftbquests.gamestage=Этап игры
+
+ftbquests.task.ftbquests.npc_quest=Пользовательский квест NPC
+ftbquests.task.ftbquests.npc_quest.id=ID квеста
+ftbquests.task.ftbquests.npc_quest.check_active=Проверить, активен ли квест
+ftbquests.task.ftbquests.npc_dialog=Диалог CustomNPCs
+ftbquests.task.ftbquests.npc_dialog.id=ID диалога
+ftbquests.task.ftbquests.npc_faction=Фракция CustomNPC
+ftbquests.task.ftbquests.npc_faction.id=ID фракции
+ftbquests.task.ftbquests.npc_faction.required_points=Необходимые баллы
+ftbquests.task.ftbquests.npc_faction.mode=Точечный режим
+
+ftbquests.task.ftbquests.reskillable=Навык, подлежащий изменению
+ftbquests.task.ftbquests.reskillable.skill=Название навыка
+ftbquests.task.ftbquests.reskillable.skill_level=Уровень умения
+ftbquests.task.ftbquests.reskillable.skillyouneed=Необходимый навык
+
+ftbquests.reward=Награда
+ftbquests.rewards=Награды
+ftbquests.reward.team_reward=Командное вознаграждение
+ftbquests.reward.emergency=Общий предмет
+ftbquests.reward.autoclaim=Автозабирать
+ftbquests.reward.autoclaim.default=По умолчанию
+ftbquests.reward.autoclaim.disabled=Отключено
+ftbquests.reward.autoclaim.enabled=Включено
+ftbquests.reward.autoclaim.no_toast=Включено, без тостов
+ftbquests.reward.autoclaim.invisible=Включено, Невидимо
+ftbquests.reward.claim_all=Получить все награды
+ftbquests.reward.collected=Награда собрана!
+ftbquests.reward.random_bonus=Случайный бонус
+
+ftbquests.reward.ftbquests.item=Предмет
+ftbquests.reward.ftbquests.item.count=Количество
+ftbquests.reward.ftbquests.item.only_one=Только один
+ftbquests.reward.ftbquests.item.only_one.tooltip=Если в инвентаре есть этот предмет, не дает его. Игнорирует NBT.
+
+ftbquests.reward.ftbquests.choice=Выбор награды
+ftbquests.reward.ftbquests.random=Случайная награда
+ftbquests.reward.ftbquests.loot=Награда за добычу
+ftbquests.reward.ftbquests.custom=Пользовательская
+
+ftbquests.reward.ftbquests.xp=Опыт
+ftbquests.reward.ftbquests.xp_levels=Уровни опыта
+
+ftbquests.reward.ftbquests.command=Команда
+ftbquests.reward.ftbquests.command.player=Запуск от имени игрока
+
+ftbquests.reward.ftbquests.advancement=Продвижение
+ftbquests.reward.ftbquests.advancement.criterion=Критерий
+ftbquests.reward.ftbquests.advancement.criterion.tooltip=Необязательно, установите, если вы хотите, чтобы был предоставлен только один критерий
+
+ftbquests.reward.ftbquests.toast=Тост
+ftbquests.reward.ftbquests.toast.description=Описание
+
+ftbquests.reward.ftbquests.gamestage=Этап игры
+ftbquests.reward.ftbquests.gamestage.silent=Без звука
+ftbquests.reward.ftbquests.gamestage.remove=Удалить
+
+ftbquests.reward.ftbquests.npc_quest=Пользовательский квест NPC
+ftbquests.reward.ftbquests.npc_quest.id=ID квеста
+
+ftbquests.reward.ftbquests.npc_faction=Фракция CustomNPC
+ftbquests.reward.ftbquests.npc_faction.id=ID фракции
+ftbquests.reward.ftbquests.npc_faction.point  Очки
+ftbquests.reward.ftbquests.npc_faction.add=Добавить
+
+ftbquests.reward.ftbquests.npc_mail=Пользовательская почта NPC
+ftbquests.reward.ftbquests.npc_mail.subject=Тема
+ftbquests.reward.ftbquests.npc_mail.sender=Отправитель
+ftbquests.reward.ftbquests.npc_mail.message=Сообщение
+ftbquests.reward.ftbquests.npc_mail.time=Время
+ftbquests.reward.ftbquests.npc_mail.been_read Прочитано
+ftbquests.reward.ftbquests.npc_mail.quest_id=Идентификатор квеста CustomNPCs
+ftbquests.reward.ftbquests.npc_mail.quest_title=Название квеста CustomNPCs
+ftbquests.reward.ftbquests.npc_mail.items=Предметы
+ftbquests.reward.ftbquests.npc_mail.time_past=Прошлое время
+
+ftbquests.reward_table =Таблица наград
+ftbquests.reward_table.hide_tooltip=Скрыть всплывающую подсказку
+ftbquests.reward_table.use_title=Использовать заголовок
+ftbquests.reward_table.edit=Редактировать таблицу наград
+ftbquests.reward_tables=Таблицы наград
+ftbquests.reward_table.nothing=Ничего
+ftbquests.reward_table.and_more=... и еще %d
+ftbquests.reward_table.empty_weight=Пустой вес
+ftbquests.reward_table.loot_size=Размер добычи
+ftbquests.reward_table.weight=Вес
+ftbquests.reward_table.set_weight=Установить вес
+ftbquests.reward_table.enable_loot_crate=Ящик с добычей
+ftbquests.reward_table.loot_crate.id=ID
+ftbquests.reward_table.loot_crate.item_name=Название предмета
+ftbquests.reward_table.loot_crate.color=Цвет
+ftbquests.reward_table.loot_crate.glow=Свечение
+ftbquests.reward_table.loot_crate.passive_weight=Вес (пассивный)
+ftbquests.reward_table.loot_crate.monster_weight=Вес (монстр)
+ftbquests.reward_table.loot_crate.boss_weight=Вес (босс)
+ftbquests.reward_table.used_in=Используется в %d наградах за квест
+
+ftbquests.leaderboard_progress=Прогресс квестов FTB
+jei.ftbquests.lootcrates=Ящики с добычей
+jei.ftbquests.lootcrates.chance=Шанс:% s
+jei.ftbquests.lootcrates.no_chance=Нет шансов получить предмет:% s
+jei.ftbquests.lootcrates.dropped_by=Выпало с:
+
+commands.ftbquests.usage=/ftbquests [subcommand]
+commands.ftbquests.editing_mode.usage=/ftbquests editing_mode [true|false|toggle] [player]
+commands.ftbquests.editing_mode.enabled=Editing Mode for %s Enabled
+commands.ftbquests.editing_mode.disabled=Editing Mode for %s Disabled
+commands.ftbquests.change_progress.usage=/ftbquests change_progress <type> <team|*> [object ID]
+commands.ftbquests.change_progress.invalid_id=Invalid Object ID!
+commands.ftbquests.change_progress.text=Progress has been changed!
+commands.ftbquests.change_team_rewards.usage=/ftbquests change_team_rewards <*|chapter> <true|false>
+commands.ftbquests.change_team_rewards.invalid_id=Invalid Chapter ID!
+commands.ftbquests.change_team_rewards.text=Changed %d reward team setting to %s
+commands.ftbquests.change_consumable.usage=/ftbquests change_consumable <*|chapter> <true|false>
+commands.ftbquests.change_consumable.text=Changed %d item task consumable setting to %s
+commands.ftbquests.import_rewards_from_chest.usage=/ftbquests import_rewards_from_chest <reward_table> [weight] [replace]
+commands.ftbquests.import_rewards_from_chest.invalid_id=Invalid Reward Table ID!
+commands.ftbquests.import_rewards_from_chest.text=Imported %d items into %s
+commands.ftbquests.weigh_from_emc.usage=/ftbquests weigh_from_emc <reward_table> [missing_emc_weight]
+commands.ftbquests.weigh_from_emc.invalid_id=Invalid Reward Table ID!
+commands.ftbquests.weigh_from_emc.text=Changed item reward weight based on EMC in %s
+commands.ftbquests.export_rewards_to_chest.usage=/ftbquests export_rewards_to_chest <reward_table>
+commands.ftbquests.export_rewards_to_chest.text=Exported %s / %s items from '%s'
+commands.ftbquests.auto_pin.usage=/ftbquests auto_pin
+commands.ftbquests.generate_chapter_with_all_items_in_game.usage=/ftbquests generate_chapter_with_all_items_in_game

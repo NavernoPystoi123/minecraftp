@@ -1,0 +1,42 @@
+{
+	x: 13.0d,
+	y: 0.5d,
+	text: [
+		"{oilcraft.54057756.381949e9.text.0}"
+	],
+	dependencies: [
+		"b9bbaf51"
+	],
+	tasks: [{
+		uid: "e3c5b2c3",
+		type: "item",
+		items: [{
+			item: "storagenetwork:request"
+		}]
+	},
+	{
+		uid: "497e5c29",
+		type: "item",
+		items: [{
+			item: "storagenetwork:master"
+		}]
+	},
+	{
+		uid: "fa6eabdb",
+		type: "item",
+		items: [{
+			item: "storagenetwork:storage_kabel"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "022e7e42",
+		type: "item",
+		item: "minecraft:chest"
+	},
+	{
+		uid: "6d0f7eec",
+		type: "xp",
+		xp: 9
+	}]
+}

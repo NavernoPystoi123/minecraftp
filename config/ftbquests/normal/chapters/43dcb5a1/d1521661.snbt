@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.d1521661.title}",
+	x: 6.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.d1521661.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"bf725f66"
+	],
+	tasks: [{
+		uid: "614eb2b4",
+		type: "kill",
+		entity: "minecraft:zombie_pigman",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "cbeebece",
+		type: "xp",
+		xp: 20
+	}]
+}

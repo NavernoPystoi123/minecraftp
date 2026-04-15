@@ -1,0 +1,29 @@
+{
+	title: "{oilcraft.54057756.edd86ffe.title}",
+	x: 8.5d,
+	y: 1.5d,
+	text: [
+		"{oilcraft.54057756.edd86ffe.text.0}"
+	],
+	dependencies: [
+		"f325df8e"
+	],
+	tasks: [{
+		uid: "78ac7935",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 1"
+		}],
+		count: 27L
+	}],
+	rewards: [{
+		uid: "616bd1b3",
+		type: "item",
+		item: "immersiveengineering:wooden_device0"
+	},
+	{
+		uid: "ea9a1e43",
+		type: "xp",
+		xp: 6
+	}]
+}

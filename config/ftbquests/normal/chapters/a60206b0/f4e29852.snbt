@@ -1,0 +1,29 @@
+{
+	x: 5.5d,
+	y: -4.0d,
+	text: [
+		"{oilcraft.a60206b0.f4e29852.text.0}"
+	],
+	dependencies: [
+		"b6a7ca2a"
+	],
+	tasks: [{
+		uid: "4839348c",
+		type: "item",
+		title: "Свинец",
+		items: [{
+			item: "geolosys:cluster 1 5"
+		}],
+		count: 5L
+	}],
+	rewards: [{
+		uid: "8145fa7b",
+		type: "item",
+		item: "geolosys:cluster 1 5"
+	},
+	{
+		uid: "584dd902",
+		type: "xp",
+		xp: 2
+	}]
+}

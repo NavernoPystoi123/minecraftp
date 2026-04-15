@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.9a03ae81.title}",
+	x: -6.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.9a03ae81.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "f22afae9",
+		type: "kill",
+		entity: "twilightforest:stable_ice_core",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "127105aa",
+		type: "xp",
+		xp: 40
+	}]
+}

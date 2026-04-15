@@ -1,0 +1,80 @@
+{
+	x: 11.0d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.54057756.3ce4562c.text.0}"
+	],
+	dependencies: [
+		"15a9f8b3"
+	],
+	tasks: [{
+		uid: "3bd6e774",
+		type: "item",
+		items: [{
+			id: "twilightforest:ironwood_chestplate",
+			tag: {
+				ench: [{
+					lvl: 1s,
+					id: 0s
+				}]
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f2b42e26",
+		type: "item",
+		items: [{
+			id: "twilightforest:ironwood_helmet",
+			tag: {
+				ench: [{
+					lvl: 1s,
+					id: 6s
+				}]
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "333adad5",
+		type: "item",
+		items: [{
+			id: "twilightforest:ironwood_leggings",
+			tag: {
+				ench: [{
+					lvl: 1s,
+					id: 0s
+				}]
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "7a30c285",
+		type: "item",
+		items: [{
+			id: "twilightforest:ironwood_boots",
+			tag: {
+				ench: [{
+					lvl: 1s,
+					id: 2s
+				}]
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ea520a37",
+		type: "item",
+		item: "twilightforest:ironwood_hoe"
+	},
+	{
+		uid: "f434d01e",
+		type: "xp",
+		xp: 24
+	}]
+}

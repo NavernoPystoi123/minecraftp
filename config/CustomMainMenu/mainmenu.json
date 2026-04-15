@@ -1,0 +1,155 @@
+{ 
+    "buttons":
+    {
+        "singleplayer":
+        {
+            "text" : "menu.singleplayer",
+            "texture" : "oilcraft:textures/single.png",
+            "posX" : 20,
+            "posY" : -125,
+            "width" : 182,
+            "height" : 44,
+            "alignment" : "left_center",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "singleplayer"
+            }
+        },
+        
+        "multiplayer":
+        {
+            "text" : "menu.multiplayer",
+            "texture" : "oilcraft:textures/multi.png",            
+            "posX" : 20,
+            "posY" : -80,
+            "width" : 182,
+            "height" : 44,
+            "alignment" : "left_center",            
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "multiplayer"
+            }
+        },
+        "mods":
+        {
+            "text" : "fml.menu.mods",
+            "texture" : "oilcraft:textures/mods.png",            
+            "posX" : 20,
+            "posY" : -35,
+            "width" : 182,
+            "height" : 44,
+            "alignment" : "left_center",            
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "mods"
+            }
+        },
+            
+        "options":
+        {
+            "text" : "menu.options",
+            "texture" : "oilcraft:textures/options.png",            
+            "posX" : 20,
+            "posY" : 10,
+            "width" : 182,
+            "height" : 44,
+            "alignment" : "left_center",            
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "options"
+            }
+        },
+        
+        "quit":
+        {
+            "text" : "menu.quit",
+            "texture" : "oilcraft:textures/exit.png",            
+            "posX" : 20,
+            "posY" : 55,
+            "width" : 182,
+            "height" : 44,
+            "alignment" : "left_center",            
+            "action" : 
+            {
+                "type" : "quit"
+            }
+        },
+        "vk":
+        {
+            "text" : " ",
+            "texture" : "oilcraft:textures/vk.png",            
+            "posX" : 20,
+            "posY" : -30,
+            "width" : 20,
+            "height" : 20,
+            "alignment" : "bottom_left",            
+            "imageWidth": "40",
+            "imageHeight": "40",
+            "action" : 
+            {
+                "type" : "openLink",
+                "link" : "https://vk.com/liberator_games"
+            }
+        },
+        "discord":
+        {
+            "text" : " ",
+            "texture" : "oilcraft:textures/discord.png",            
+            "posX" : 45,
+            "posY" : -30,
+            "width" : 20,
+            "height" : 20,
+            "alignment" : "bottom_left",            
+            "imageWidth": "40",
+            "imageHeight": "40",
+            "action" : 
+            {
+                "type" : "openLink",
+                "link" : "https://discord.gg/sKzA3EcT5r"
+            }
+        },
+        "language":
+        {
+            "text" : " ",
+            "texture" : "oilcraft:textures/lang.png",            
+            "posX" : 70,
+            "posY" : -30,
+            "width" : 20,
+            "height" : 20,
+            "alignment" : "bottom_left",            
+            "imageWidth": "40",
+            "imageHeight": "40",
+            "action" : 
+            {
+                "type" : "openGui",
+                "gui" : "languages"
+            }
+        }
+    },
+    
+    "labels":
+    {
+        "mojang":
+        {
+            "text" : "Copyright Mojang AB. Do not distribute!",
+            "posX" : -150,
+            "posY" : -10,
+            "color" : -1,
+            "alignment" : "bottom_right"
+        }
+    },
+        
+    "other":
+    {
+        "background":
+        {
+            "image" : "oilcraft:textures/background.png",
+            "mode" : "stretch"
+            }
+        }
+    }
+}

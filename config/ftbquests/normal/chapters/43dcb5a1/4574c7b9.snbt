@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.4574c7b9.title}",
+	x: -11.5d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.4574c7b9.description}",
+	text: [
+		"{oilcraft.43dcb5a1.4574c7b9.text.0}"
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	size: 1.3d,
+	tasks: [{
+		uid: "6a90089a",
+		type: "kill",
+		entity: "minecraft:elder_guardian",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "05a0d602",
+		type: "xp",
+		xp: 600
+	}]
+}

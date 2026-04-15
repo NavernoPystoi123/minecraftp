@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.b9638460.title}",
+	x: -10.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.b9638460.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	tasks: [{
+		uid: "b6eeefe0",
+		type: "kill",
+		entity: "minecraft:silverfish",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "e54b4d8f",
+		type: "xp",
+		xp: 10
+	}]
+}

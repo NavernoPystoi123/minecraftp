@@ -1,0 +1,28 @@
+{
+	x: -3.0d,
+	y: 8.0d,
+	text: [
+		"{oilcraft.9a13c65e.fab9eb9a.text.0}"
+	],
+	dependencies: [
+		"65f02960",
+		"03b5d716"
+	],
+	tasks: [{
+		uid: "2a3a4065",
+		type: "item",
+		items: [{
+			item: "forgecraft:toolbench"
+		}]
+	}],
+	rewards: [{
+		uid: "5839ec75",
+		type: "item",
+		item: "forgecraft:sharpbench"
+	},
+	{
+		uid: "ecd9f531",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.5772ce8b.title}",
+	icon: "harvestcraft:hardenedleatherbootsitem",
+	x: 1.0d,
+	y: -3.0d,
+	description: "{oilcraft.43dcb5a1.5772ce8b.description}",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "b246e667",
+		type: "stat",
+		stat: "stat.jump",
+		value: 1000
+	}],
+	rewards: [{
+		uid: "45e66ad8",
+		type: "xp",
+		xp: 100
+	}]
+}

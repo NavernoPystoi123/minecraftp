@@ -1,0 +1,31 @@
+{
+	x: -4.0d,
+	y: 6.5d,
+	text: [
+		"{oilcraft.9a13c65e.7add414a.text.0}"
+	],
+	dependencies: [
+		"bd7465cb"
+	],
+	tasks: [{
+		uid: "0d0e9f5a",
+		type: "item",
+		items: [{
+			id: "primal:smelter",
+			tag: {
+				type: "mud"
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "05a7012d",
+		type: "item",
+		item: "primal:smelter_lid_mud"
+	},
+	{
+		uid: "3130542c",
+		type: "xp",
+		xp: 6
+	}]
+}

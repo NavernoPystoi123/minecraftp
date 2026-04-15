@@ -1,0 +1,28 @@
+{
+	x: -1.0d,
+	y: 8.5d,
+	text: [
+		"{oilcraft.9a13c65e.03b5d716.text.0}"
+	],
+	dependencies: [
+		"568ab695"
+	],
+	tasks: [{
+		uid: "2237bb47",
+		type: "item",
+		items: [{
+			item: "forgecraft:stoneanvil"
+		}]
+	}],
+	rewards: [{
+		uid: "82d9b34f",
+		type: "item",
+		item: "forgecraft:wroughtironchunk",
+		count: 3
+	},
+	{
+		uid: "08e3cdd1",
+		type: "xp",
+		xp: 6
+	}]
+}

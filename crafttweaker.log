@@ -1,0 +1,74 @@
+[PREINITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit]]
+[PREINITIALIZATION][SERVER][INFO] Loading scripts for loader with names [preinit]
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: Deleted Recipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: Mods Recipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: Vanilla Recipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] Completed script loading in: 1ms
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Building registry
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Successfully built item registry
+[INITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit], [recipeevent | crafttweaker]]
+[INITIALIZATION][SERVER][INFO] Loading scripts for loader with names [crafttweaker | recipeevent]
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: Deleted Recipes.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: Mods Recipes.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: Vanilla Recipes.zs}
+[INITIALIZATION][SERVER][INFO] Completed script loading in: 493ms
+[POSTINITIALIZATION][SERVER][INFO] Removing recipes for various outputs
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:minecraft_leather_helmet"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:leather_helmet"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:minecraft_leather_chestplate"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:leather_chestplate"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:minecraft_leather_leggings"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:leather_leggings"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:minecraft_leather_boots"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "harvestcraft:leather_boots"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "animania:bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:chest"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:glass_bottle"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:light_gray_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:gray_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:black_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:pink_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:red_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:lime_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:green_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:white_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:cyan_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:purple_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:orange_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:magenta_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:blue_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:light_blue_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:brown_bed"
+[POSTINITIALIZATION][SERVER][INFO] Removing recipe with name "minecraft:yellow_bed"
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Tool Bench with name ct_shaped-98456541
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sharpening Bench with name ct_shaped360755749
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Industrial Hemp Seeds with name ct_shaped-1909179045
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Chest with name ct_shaped1228290416
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Glass Bottle with name ct_shaped1452790236
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for End Rod with name ct_shaped-677763567
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Daylight Sensor with name ct_shaped-1764835209
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Book with name ct_shaped-1539671556
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Brewing Stand with name ct_shaped1674567079
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Paper with name ct_shaped-1514057792
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Paper with name ct_shaped345687343
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Enchantment Table with name ct_shaped837205349
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Shield with name ct_shaped-245755330
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Eye of Ender with name ct_shaped199953120
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Magma Cream with name ct_shaped-1877287409
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Tripwire Hook with name ct_shaped-1241241009
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Light Gray Bed with name ct_shaped-1195411146
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Gray Bed with name ct_shaped906066397
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Black Bed with name ct_shaped458179728
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Pink Bed with name ct_shaped-1287423356
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Red Bed with name ct_shaped-722813679
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Lime Bed with name ct_shaped814054187
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Green Bed with name ct_shaped-1903807086
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for White Bed with name ct_shaped-842261656
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cyan Bed with name ct_shaped998078607
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Purple Bed with name ct_shaped-1151820011
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Orange Bed with name ct_shaped630029767
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Magenta Bed with name ct_shaped-1471447776
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Blue Bed with name ct_shaped29173396
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Light Blue Bed with name ct_shaped722041977
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Brown Bed with name ct_shaped1210166803
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Yellow Bed with name ct_shaped-1379435566

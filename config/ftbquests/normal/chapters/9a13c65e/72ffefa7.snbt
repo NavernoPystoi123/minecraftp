@@ -1,0 +1,58 @@
+{
+	title: "{oilcraft.9a13c65e.72ffefa7.title}",
+	x: -0.5d,
+	y: 4.5d,
+	text: [
+		"{oilcraft.9a13c65e.72ffefa7.text.0}"
+	],
+	dependencies: [
+		"9f5f2921"
+	],
+	tasks: [{
+		uid: "b9e4a937",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "79fa4e23",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_chestplate"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e8f44e03",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_leggings"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "4a6d39a7",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "95770672",
+		type: "item",
+		item: "geolosys:cluster",
+		count: 12
+	},
+	{
+		uid: "e8338414",
+		type: "xp",
+		xp: 24
+	}]
+}

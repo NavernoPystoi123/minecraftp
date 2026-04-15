@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.891e663f.title}",
+	x: 8.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.891e663f.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"bf725f66"
+	],
+	tasks: [{
+		uid: "0b4ca4d3",
+		type: "kill",
+		disable_toast: true,
+		entity: "minecraft:blaze",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "9fb08428",
+		type: "xp",
+		xp: 20
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	x: 11.0d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.c8a11b84.b4231d5a.text.0}"
+	],
+	dependencies: [
+		"76564be7"
+	],
+	tasks: [{
+		uid: "fc4e67e8",
+		type: "item",
+		title: "Асфальт",
+		items: [{
+			item: "immersivepetroleum:stone_decoration"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "ff8923d1",
+		type: "item",
+		item: "immersivepetroleum:stone_decoration",
+		count: 8
+	},
+	{
+		uid: "40630713",
+		type: "xp",
+		xp: 3
+	}]
+}

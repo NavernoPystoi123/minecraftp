@@ -1,0 +1,24 @@
+{
+	x: 4.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.54057756.d8732236.text.0}"
+	],
+	dependencies: [
+		"7948c0ad"
+	],
+	tasks: [{
+		uid: "d0ce1025",
+		type: "item",
+		items: [{
+			item: "twilightforest:lamp_of_cinders"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "44287667",
+		type: "xp",
+		xp: 3
+	}]
+}

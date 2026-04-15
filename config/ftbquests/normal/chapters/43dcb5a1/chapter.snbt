@@ -1,0 +1,26 @@
+{
+	title: "Достижения",
+	icon: {
+		id: "minecraft:enchanted_book",
+		tag: {
+			StoredEnchantments: [{
+				lvl: 1s,
+				id: 0s
+			}]
+		}
+	},
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 0.0d,
+		y: 0.5d,
+		width: 32.0d,
+		height: 18.0d,
+		rotation: 0.0d,
+		image: "quests:6achievements.png",
+		hover: [],
+		click: "",
+		dev: false
+	}]
+}

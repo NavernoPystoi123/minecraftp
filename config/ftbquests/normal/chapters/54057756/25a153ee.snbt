@@ -1,0 +1,20 @@
+{
+	x: -2.0d,
+	y: -1.5d,
+	text: [
+		"{oilcraft.54057756.25a153ee.text.0}"
+	],
+	dependencies: [
+		"5f06cd2f"
+	],
+	tasks: [{
+		uid: "51ace483",
+		type: "checkmark",
+		title: "Найдите портал в Энд"
+	}],
+	rewards: [{
+		uid: "89e91b50",
+		type: "xp",
+		xp: 1
+	}]
+}

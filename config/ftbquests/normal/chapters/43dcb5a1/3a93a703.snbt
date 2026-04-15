@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.3a93a703.title}",
+	x: -4.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.3a93a703.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "f3be3609",
+		type: "kill",
+		entity: "twilightforest:fire_beetle",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "db884b0e",
+		type: "xp",
+		xp: 40
+	}]
+}

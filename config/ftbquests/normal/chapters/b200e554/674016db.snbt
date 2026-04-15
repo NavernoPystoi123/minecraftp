@@ -1,0 +1,28 @@
+{
+	x: 6.5d,
+	y: -3.5d,
+	text: [
+		"{oilcraft.b200e554.674016db.text.0}"
+	],
+	dependencies: [
+		"a671de25"
+	],
+	tasks: [{
+		uid: "1e7a4a2e",
+		type: "item",
+		items: [{
+			item: "minecraft:cobblestone"
+		}],
+		count: 24L
+	}],
+	rewards: [{
+		uid: "56707acc",
+		type: "xp",
+		xp: 2
+	},
+	{
+		uid: "06a9881c",
+		type: "item",
+		item: "geolosys:cluster"
+	}]
+}

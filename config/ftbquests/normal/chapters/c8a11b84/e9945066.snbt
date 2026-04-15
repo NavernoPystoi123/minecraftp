@@ -1,0 +1,27 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	dependencies: [
+		"fc7cf5a7"
+	],
+	tasks: [{
+		uid: "0aecc71a",
+		type: "item",
+		title: "Алюминий",
+		items: [{
+			item: "geolosys:cluster 1 6"
+		}],
+		count: 10L
+	}],
+	rewards: [{
+		uid: "bcfddfab",
+		type: "item",
+		item: "geolosys:cluster 1 6",
+		count: 2
+	},
+	{
+		uid: "4fb864d3",
+		type: "xp",
+		xp: 2
+	}]
+}

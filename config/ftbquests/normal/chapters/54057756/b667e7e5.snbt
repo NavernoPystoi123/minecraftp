@@ -1,0 +1,24 @@
+{
+	x: 10.5d,
+	y: -2.0d,
+	dependencies: [
+		"6553ec55"
+	],
+	tasks: [{
+		uid: "1ccc2f78",
+		type: "item",
+		items: [{
+			item: "storagedrawers:controller"
+		}]
+	}],
+	rewards: [{
+		uid: "e038e17b",
+		type: "item",
+		item: "storagedrawers:upgrade_storage 1 2"
+	},
+	{
+		uid: "75aaef06",
+		type: "xp",
+		xp: 6
+	}]
+}

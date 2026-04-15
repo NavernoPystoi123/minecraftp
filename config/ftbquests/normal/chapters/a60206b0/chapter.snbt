@@ -1,0 +1,18 @@
+{
+	title: "4. Индустриализация. 1 часть",
+	icon: "immersiveengineering:metal_decoration0 1 4",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: "",
+	images: [{
+		x: 1.0d,
+		y: -3.5d,
+		width: 32.0d,
+		height: 18.0d,
+		rotation: 0.0d,
+		image: "quests:4background.png",
+		hover: [],
+		click: "",
+		dev: false
+	}]
+}

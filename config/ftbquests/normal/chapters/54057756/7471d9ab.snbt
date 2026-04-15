@@ -1,0 +1,37 @@
+{
+	title: "{oilcraft.54057756.7471d9ab.title}",
+	x: -3.5d,
+	y: 1.5d,
+	dependencies: [
+		"2ddea62d"
+	],
+	tasks: [{
+		uid: "bfcf4159",
+		type: "item",
+		items: [{
+			item: "betterwithmods:single_machine"
+		}]
+	},
+	{
+		uid: "065ab0c3",
+		type: "item",
+		items: [{
+			item: "betterwithmods:hand_crank"
+		}]
+	}],
+	rewards: [{
+		uid: "f1f8f344",
+		type: "item",
+		item: "betterwithmods:material"
+	},
+	{
+		uid: "834747af",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "dff25d23",
+		type: "item",
+		item: "betterwithmods:manual"
+	}]
+}

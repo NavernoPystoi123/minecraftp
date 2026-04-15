@@ -1,0 +1,24 @@
+{
+	x: 8.5d,
+	y: -2.0d,
+	dependencies: [
+		"805369db"
+	],
+	tasks: [{
+		uid: "62f49aea",
+		type: "item",
+		items: [{
+			item: "minecraft:piston"
+		}]
+	}],
+	rewards: [{
+		uid: "b3e20410",
+		type: "item",
+		item: "betterwithmods:urn"
+	},
+	{
+		uid: "f5dbccda",
+		type: "xp",
+		xp: 6
+	}]
+}

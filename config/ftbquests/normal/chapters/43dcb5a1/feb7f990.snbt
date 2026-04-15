@@ -1,0 +1,32 @@
+{
+	title: "{oilcraft.43dcb5a1.feb7f990.title}",
+	icon: {
+		id: "harvestcraft:hardenedleatherbootsitem",
+		tag: {
+			ench: [{
+				lvl: 1s,
+				id: 34s
+			}]
+		}
+	},
+	x: 1.0d,
+	y: -4.0d,
+	description: "прыгнуть 10 000 раз",
+	text: [
+		""
+	],
+	dependencies: [
+		"5772ce8b"
+	],
+	tasks: [{
+		uid: "52c37aa3",
+		type: "stat",
+		stat: "stat.jump",
+		value: 9000
+	}],
+	rewards: [{
+		uid: "dd62a775",
+		type: "xp",
+		xp: 1000
+	}]
+}

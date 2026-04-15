@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.a59778d5.title}",
+	x: 6.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.a59778d5.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"1ab5e603"
+	],
+	tasks: [{
+		uid: "480c1949",
+		type: "kill",
+		entity: "minecraft:shulker",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "2a17de5d",
+		type: "xp",
+		xp: 30
+	}]
+}

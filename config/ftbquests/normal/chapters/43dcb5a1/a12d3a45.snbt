@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.a12d3a45.title}",
+	icon: "minecraft:wooden_sword",
+	x: 4.0d,
+	y: -1.5d,
+	description: "{oilcraft.43dcb5a1.a12d3a45.description}",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "ea78ef82",
+		type: "stat",
+		stat: "stat.mobKills",
+		value: 100
+	}],
+	rewards: [{
+		uid: "f12898dd",
+		type: "xp",
+		xp: 50
+	}]
+}

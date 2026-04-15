@@ -1,0 +1,15 @@
+{
+	title: "{oilcraft.43dcb5a1.85c843dd.title}",
+	icon: "minecraft:writable_book",
+	x: 3.5d,
+	y: 0.5d,
+	text: [
+		"{oilcraft.43dcb5a1.85c843dd.text.0}"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "6a4ad8d0",
+		type: "dimension",
+		dim: 0
+	}]
+}

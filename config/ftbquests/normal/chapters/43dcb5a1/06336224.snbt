@@ -1,0 +1,32 @@
+{
+	title: "{oilcraft.43dcb5a1.06336224.title}",
+	icon: {
+		id: "twilightforest:fiery_sword",
+		tag: {
+			ench: [{
+				lvl: 2s,
+				id: 20s
+			}]
+		}
+	},
+	x: 4.0d,
+	y: -5.5d,
+	description: "Убить 10 000 любых существ",
+	text: [
+		""
+	],
+	dependencies: [
+		"0a5727cc"
+	],
+	tasks: [{
+		uid: "60b62831",
+		type: "stat",
+		stat: "stat.mobKills",
+		value: 5000
+	}],
+	rewards: [{
+		uid: "c1179476",
+		type: "xp",
+		xp: 5000
+	}]
+}

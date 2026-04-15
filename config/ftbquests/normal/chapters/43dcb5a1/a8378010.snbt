@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.a8378010.title}",
+	x: 9.5d,
+	y: 3.5d,
+	description: "{oilcraft.43dcb5a1.a8378010.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"a8318d7e"
+	],
+	tasks: [{
+		uid: "15df7875",
+		type: "kill",
+		entity: "minecraft:wither_skeleton",
+		value: 60L
+	}],
+	rewards: [{
+		uid: "9909e257",
+		type: "xp",
+		xp: 120
+	}]
+}

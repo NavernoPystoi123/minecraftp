@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.b200e554.e07197a3.title}",
+	x: 0.5d,
+	y: -1.5d,
+	text: [
+		"{oilcraft.b200e554.e07197a3.text.0}"
+	],
+	dependencies: [
+		"9568ea77"
+	],
+	tasks: [{
+		uid: "e30a82dd",
+		type: "item",
+		items: [{
+			item: "primal:plant_cordage"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "681538fc",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "fe83324e",
+		type: "item",
+		item: "primal:plant_cordage",
+		count: 2
+	}]
+}

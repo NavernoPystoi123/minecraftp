@@ -1,0 +1,35 @@
+{
+	title: "{oilcraft.a60206b0.78ba9a5c.title}",
+	x: 1.5d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.a60206b0.78ba9a5c.text.0}"
+	],
+	dependencies: [
+		"c02a77d8"
+	],
+	tasks: [{
+		uid: "ee8a317e",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:connector 1 2"
+		}]
+	},
+	{
+		uid: "867fc7d4",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wirecoil 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "86526851",
+		type: "item",
+		item: "immersiveengineering:connector 1 2"
+	},
+	{
+		uid: "b9b84f54",
+		type: "xp",
+		xp: 6
+	}]
+}

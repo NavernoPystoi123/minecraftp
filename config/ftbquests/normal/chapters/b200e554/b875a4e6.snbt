@@ -1,0 +1,26 @@
+{
+	x: 3.5d,
+	y: -5.0d,
+	dependencies: [
+		"d2a28c4b"
+	],
+	tasks: [{
+		uid: "037b2282",
+		type: "item",
+		items: [{
+			item: "primal:flint_shears"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "28a68a1c",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "ec4f2355",
+		type: "item",
+		item: "primal:thatch"
+	}]
+}

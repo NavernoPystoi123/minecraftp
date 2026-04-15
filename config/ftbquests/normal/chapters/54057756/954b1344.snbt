@@ -1,0 +1,38 @@
+{
+	title: "{oilcraft.54057756.954b1344.title}",
+	x: -4.5d,
+	y: 0.0d,
+	text: [
+		"{oilcraft.54057756.954b1344.text.0}"
+	],
+	dependencies: [
+		"d82f0773"
+	],
+	tasks: [{
+		uid: "764f2098",
+		type: "item",
+		items: [{
+			item: "minecraft:netherrack"
+		}],
+		count: 16L
+	},
+	{
+		uid: "9f8e799a",
+		type: "item",
+		items: [{
+			item: "minecraft:glowstone_dust"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "7d22234a",
+		type: "item",
+		item: "minecraft:nether_brick",
+		count: 6
+	},
+	{
+		uid: "de627470",
+		type: "xp",
+		xp: 4
+	}]
+}

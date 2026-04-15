@@ -1,0 +1,30 @@
+{
+	x: 7.0d,
+	y: 1.5d,
+	text: [
+		"{oilcraft.54057756.f325df8e.text.0}"
+	],
+	dependencies: [
+		"6de8281d"
+	],
+	tasks: [{
+		uid: "d0956af3",
+		type: "item",
+		title: "Доски + креазот = любофь!!",
+		items: [{
+			item: "immersiveengineering:treated_wood"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "11c7d420",
+		type: "item",
+		item: "immersiveengineering:material",
+		count: 6
+	},
+	{
+		uid: "158c24c0",
+		type: "xp",
+		xp: 3
+	}]
+}

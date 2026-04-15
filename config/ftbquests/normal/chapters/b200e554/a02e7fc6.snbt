@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.b200e554.a02e7fc6.title}",
+	x: 0.5d,
+	y: -2.5d,
+	text: [
+		"{oilcraft.b200e554.a02e7fc6.text.0}"
+	],
+	dependencies: [
+		"9568ea77"
+	],
+	tasks: [{
+		uid: "f4581d6e",
+		type: "item",
+		items: [{
+			item: "primal:flint_knapp"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "4292795b",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "7c87017b",
+		type: "item",
+		item: "primal:bone_knapp",
+		count: 6
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "{oilcraft.9a13c65e.bd7465cb.title}",
+	x: -2.5d,
+	y: 6.5d,
+	text: [
+		"{oilcraft.9a13c65e.bd7465cb.text.0}"
+	],
+	dependencies: [
+		"22797990"
+	],
+	tasks: [{
+		uid: "3f9ae8dc",
+		type: "item",
+		items: [{
+			item: "primal:mud_brick_wet"
+		}],
+		count: 5L
+	}],
+	rewards: [{
+		uid: "6e14ec62",
+		type: "item",
+		item: "primal:mud_brick_wet"
+	},
+	{
+		uid: "eaf46204",
+		type: "xp",
+		xp: 3
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.bf725f66.title}",
+	icon: "minecraft:nether_star",
+	x: 4.5d,
+	y: 2.5d,
+	shape: "rsquare",
+	description: "{oilcraft.43dcb5a1.bf725f66.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"85c843dd"
+	],
+	tasks: [{
+		uid: "cf716b4b",
+		type: "dimension",
+		dim: -1
+	}],
+	rewards: [{
+		uid: "19da535d",
+		type: "xp",
+		xp: 20
+	}]
+}

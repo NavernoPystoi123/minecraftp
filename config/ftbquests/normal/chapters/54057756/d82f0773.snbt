@@ -1,0 +1,31 @@
+{
+	x: -7.0d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"{oilcraft.54057756.d82f0773.text.0}"
+	],
+	dependencies: [
+		"ff5566ae"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6ce6e08c",
+		type: "item",
+		title: "Стержень огня",
+		items: [{
+			item: "minecraft:blaze_rod"
+		}],
+		count: 6L
+	}],
+	rewards: [{
+		uid: "bbc9acfd",
+		type: "item",
+		item: "minecraft:blaze_rod"
+	},
+	{
+		uid: "0667a3fe",
+		type: "xp",
+		xp: 2
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "{oilcraft.43dcb5a1.939204e0.title}",
+	icon: "immersiveengineering:metal_decoration0 1 5",
+	x: 9.5d,
+	y: 0.5d,
+	description: "{oilcraft.43dcb5a1.939204e0.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"c8a11b84",
+		"85c843dd"
+	],
+	rewards: [{
+		uid: "1f263c04",
+		type: "xp",
+		xp: 500
+	}]
+}

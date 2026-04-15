@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.a1190cfe.title}",
+	x: -2.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.a1190cfe.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "63c271ee",
+		type: "kill",
+		entity: "twilightforest:goblin_knight_lower",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "1ab27b95",
+		type: "xp",
+		xp: 40
+	}]
+}

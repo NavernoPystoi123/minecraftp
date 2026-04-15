@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.0a5727cc.title}",
+	icon: "minecraft:diamond_sword",
+	x: 4.0d,
+	y: -4.5d,
+	description: "{oilcraft.43dcb5a1.0a5727cc.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5fa04da1"
+	],
+	tasks: [{
+		uid: "6b6d28c4",
+		type: "stat",
+		stat: "stat.mobKills",
+		value: 4000
+	}],
+	rewards: [{
+		uid: "3bc1c7d5",
+		type: "xp",
+		xp: 2500
+	}]
+}

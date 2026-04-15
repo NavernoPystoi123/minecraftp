@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.883a4fa6.title}",
+	icon: "minecraft:saddle",
+	x: 5.0d,
+	y: -5.0d,
+	description: "{oilcraft.43dcb5a1.883a4fa6.description}",
+	text: [
+		"{oilcraft.43dcb5a1.883a4fa6.text.0}"
+	],
+	tasks: [{
+		uid: "f262c2ee",
+		type: "stat",
+		stat: "stat.pigOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "4c6536f1",
+		type: "xp",
+		xp: 100
+	}]
+}

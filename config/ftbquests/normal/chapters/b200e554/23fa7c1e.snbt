@@ -1,0 +1,29 @@
+{
+	x: 2.0d,
+	y: -3.5d,
+	text: [
+		"{oilcraft.b200e554.23fa7c1e.text.0}"
+	],
+	dependencies: [
+		"4f3a0647"
+	],
+	tasks: [{
+		uid: "1acfee4e",
+		type: "item",
+		items: [{
+			item: "primal:flint_saw"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ca05cb47",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "f3c353d6",
+		type: "item",
+		item: "primal:bone_saw"
+	}]
+}

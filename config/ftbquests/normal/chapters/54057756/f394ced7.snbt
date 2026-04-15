@@ -1,0 +1,30 @@
+{
+	x: -2.0d,
+	y: 2.0d,
+	text: [
+		"{oilcraft.54057756.f394ced7.text.0}"
+	],
+	dependencies: [
+		"7471d9ab"
+	],
+	tasks: [{
+		uid: "5fd38caa",
+		type: "item",
+		title: "Красный камень, который распадается на порошок",
+		items: [{
+			item: "minecraft:redstone"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "13c403df",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 4
+	},
+	{
+		uid: "8b55e7b5",
+		type: "xp",
+		xp: 2
+	}]
+}

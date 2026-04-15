@@ -1,0 +1,26 @@
+{
+	title: "{oilcraft.43dcb5a1.6cd081a9.title}",
+	icon: {
+		id: "minecraft:potion",
+		tag: {
+			Potion: "minecraft:water"
+		}
+	},
+	x: 2.0d,
+	y: -2.0d,
+	description: "Поплавать",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "976941a7",
+		type: "stat",
+		stat: "stat.swimOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "b660a15f",
+		type: "xp",
+		xp: 1
+	}]
+}

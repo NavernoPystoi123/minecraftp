@@ -1,0 +1,25 @@
+{
+	title: "{oilcraft.b200e554.15ccb028.title}",
+	x: -3.0d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.15ccb028.text.0}",
+		"{oilcraft.b200e554.15ccb028.text.1}",
+		"{oilcraft.b200e554.15ccb028.text.2}",
+		"{oilcraft.b200e554.15ccb028.text.3}",
+		"{oilcraft.b200e554.15ccb028.text.4}",
+		"",
+		"{oilcraft.b200e554.15ccb028.text.6}"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "3c51bffe",
+		type: "checkmark",
+		title: "LGame Studio приветствует"
+	}],
+	rewards: [{
+		uid: "7e72e255",
+		type: "xp",
+		xp: 1
+	}]
+}

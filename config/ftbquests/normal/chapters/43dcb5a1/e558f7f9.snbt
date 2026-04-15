@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.e558f7f9.title}",
+	x: -6.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.e558f7f9.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "56cca4d0",
+		type: "kill",
+		entity: "twilightforest:pinch_beetle",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "f93e8582",
+		type: "xp",
+		xp: 40
+	}]
+}

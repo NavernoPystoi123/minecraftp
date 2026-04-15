@@ -1,0 +1,34 @@
+{
+	title: "{oilcraft.43dcb5a1.ce5cdeeb.title}",
+	icon: {
+		id: "minecraft:clock",
+		tag: {
+			ench: [{
+				lvl: 1s,
+				id: 0s
+			}],
+			RepairCost: 1
+		}
+	},
+	x: -3.0d,
+	y: 0.5d,
+	description: "Провести в игре 1 месяц",
+	text: [
+		"{oilcraft.43dcb5a1.ce5cdeeb.text.0}"
+	],
+	dependencies: [
+		"2db63fad"
+	],
+	size: 1.3d,
+	tasks: [{
+		uid: "6e496867",
+		type: "stat",
+		stat: "stat.playOneMinute",
+		value: 51840000
+	}],
+	rewards: [{
+		uid: "baecda1c",
+		type: "xp",
+		xp: 4200
+	}]
+}

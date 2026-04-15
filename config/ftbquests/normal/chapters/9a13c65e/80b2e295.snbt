@@ -1,0 +1,30 @@
+{
+	x: -5.5d,
+	y: 4.5d,
+	text: [
+		"{oilcraft.9a13c65e.80b2e295.text.0}"
+	],
+	dependencies: [
+		"c27162d5"
+	],
+	tasks: [{
+		uid: "691896ed",
+		type: "item",
+		items: [{
+			item: "animania:item_tiller"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7fc6f51f",
+		type: "item",
+		item: "minecraft:wheat_seeds",
+		count: 6
+	},
+	{
+		uid: "c453acb8",
+		type: "xp",
+		xp: 6
+	}]
+}

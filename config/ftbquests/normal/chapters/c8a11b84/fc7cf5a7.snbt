@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: 1.0d,
+	text: [
+		"{oilcraft.c8a11b84.fc7cf5a7.text.0}"
+	],
+	dependencies: [
+		"56f27864"
+	],
+	tasks: [{
+		uid: "bc372c8d",
+		type: "checkmark",
+		title: "Постройте Дуговую Печь"
+	}],
+	rewards: [{
+		uid: "a06703c6",
+		type: "xp",
+		xp: 1
+	}]
+}

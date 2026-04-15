@@ -1,0 +1,28 @@
+{
+	title: "{oilcraft.9a13c65e.1ba5e844.title}",
+	x: -0.5d,
+	y: 9.5d,
+	text: [
+		"{oilcraft.9a13c65e.1ba5e844.text.0}"
+	],
+	dependencies: [
+		"568ab695"
+	],
+	tasks: [{
+		uid: "6d488c61",
+		type: "item",
+		items: [{
+			item: "ironchest:iron_chest"
+		}]
+	}],
+	rewards: [{
+		uid: "f2d4f724",
+		type: "item",
+		item: "minecraft:chest"
+	},
+	{
+		uid: "7e459295",
+		type: "xp",
+		xp: 6
+	}]
+}

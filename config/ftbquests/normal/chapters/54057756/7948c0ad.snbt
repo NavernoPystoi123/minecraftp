@@ -1,0 +1,25 @@
+{
+	x: 5.0d,
+	y: -5.5d,
+	text: [
+		"{oilcraft.54057756.7948c0ad.text.0}",
+		"{oilcraft.54057756.7948c0ad.text.1}"
+	],
+	dependencies: [
+		"1a2dc682"
+	],
+	tasks: [{
+		uid: "d229a0f7",
+		type: "item",
+		items: [{
+			item: "twilightforest:giant_pickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9897c441",
+		type: "xp",
+		xp: 6
+	}]
+}

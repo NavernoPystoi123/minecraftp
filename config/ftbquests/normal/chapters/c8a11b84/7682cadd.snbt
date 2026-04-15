@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.c8a11b84.7682cadd.title}",
+	x: 12.5d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.c8a11b84.7682cadd.text.0}"
+	],
+	dependencies: [
+		"b4231d5a"
+	],
+	tasks: [{
+		uid: "7ae63bf6",
+		type: "item",
+		items: [{
+			item: "vehicle:workstation"
+		}]
+	}],
+	rewards: [{
+		uid: "0c6bf971",
+		type: "xp",
+		xp: 6
+	}]
+}

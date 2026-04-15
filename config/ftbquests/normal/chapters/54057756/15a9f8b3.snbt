@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.54057756.15a9f8b3.title}",
+	x: 11.0d,
+	y: 1.0d,
+	text: [
+		"{oilcraft.54057756.15a9f8b3.text.0}"
+	],
+	dependencies: [
+		"5988ee06"
+	],
+	tasks: [{
+		uid: "b913f198",
+		type: "item",
+		items: [{
+			item: "primal:sword_crude_wootz"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d5cd5218",
+		type: "item",
+		item: "forgecraft:steelaxe"
+	},
+	{
+		uid: "384c317c",
+		type: "xp",
+		xp: 6
+	}]
+}

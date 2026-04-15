@@ -1,0 +1,24 @@
+{
+	x: 6.5d,
+	y: 0.0d,
+	dependencies: [
+		"d30c64b3"
+	],
+	tasks: [{
+		uid: "60cd4416",
+		type: "item",
+		items: [{
+			item: "betterwithmods:hibachi"
+		}]
+	}],
+	rewards: [{
+		uid: "39e4e8c2",
+		type: "item",
+		item: "betterwithmods:bellows"
+	},
+	{
+		uid: "ca5fb6ab",
+		type: "xp",
+		xp: 6
+	}]
+}

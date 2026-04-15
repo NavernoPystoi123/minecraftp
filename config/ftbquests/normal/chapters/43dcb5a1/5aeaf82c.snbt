@@ -1,0 +1,30 @@
+{
+	title: "{oilcraft.43dcb5a1.5aeaf82c.title}",
+	icon: {
+		id: "forge:bucketfilled",
+		tag: {
+			FluidName: "oil",
+			Amount: 1000
+		}
+	},
+	disable_toast: true,
+	x: 11.0d,
+	y: 0.5d,
+	description: "Необходимо пройти все эпохи",
+	text: [
+		""
+	],
+	dependencies: [
+		"542ec88f",
+		"da6becb9",
+		"939204e0",
+		"f6b9223c",
+		"2af61139"
+	],
+	size: 1.3d,
+	rewards: [{
+		uid: "08f51d12",
+		type: "xp",
+		xp: 500
+	}]
+}

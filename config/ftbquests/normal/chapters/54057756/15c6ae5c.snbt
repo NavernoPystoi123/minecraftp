@@ -1,0 +1,30 @@
+{
+	x: 1.0d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.54057756.15c6ae5c.text.0}"
+	],
+	dependencies: [
+		"0a8e0765"
+	],
+	tasks: [{
+		uid: "e678273f",
+		type: "item",
+		title: "Молотый незерит",
+		items: [{
+			item: "betterwithmods:material 1 15"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "664535f5",
+		type: "item",
+		item: "betterwithmods:material 1 15",
+		count: 4
+	},
+	{
+		uid: "cf1c6325",
+		type: "xp",
+		xp: 2
+	}]
+}

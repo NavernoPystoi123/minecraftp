@@ -1,0 +1,18 @@
+{
+	title: "{oilcraft.43dcb5a1.ddcc5f61.title}",
+	icon: "minecraft:iron_horse_armor",
+	x: 5.0d,
+	y: -3.5d,
+	description: "{oilcraft.43dcb5a1.ddcc5f61.description}",
+	tasks: [{
+		uid: "7d92b436",
+		type: "stat",
+		stat: "stat.horseOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "6c2aa48c",
+		type: "xp",
+		xp: 50
+	}]
+}

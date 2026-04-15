@@ -1,0 +1,27 @@
+{
+	x: 2.0d,
+	y: 0.0d,
+	text: [
+		"{oilcraft.c8a11b84.83818e6c.text.0}"
+	],
+	dependencies: [
+		"597222d2"
+	],
+	tasks: [{
+		uid: "e4fe1686",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:connector 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "4dff3d65",
+		type: "item",
+		item: "immersiveengineering:connector 1 5"
+	},
+	{
+		uid: "602570c5",
+		type: "xp",
+		xp: 3
+	}]
+}

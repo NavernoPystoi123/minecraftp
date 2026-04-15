@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.a60206b0.2390582b.title}",
+	x: 1.0d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.a60206b0.2390582b.text.0}"
+	],
+	dependencies: [
+		"c02a77d8"
+	],
+	tasks: [{
+		uid: "6a552d63",
+		type: "checkmark",
+		title: "Для пресса, иногда нужны чертежы, чтобы делать более сложные инструменты и вещи. Попробуйте сделать один"
+	}],
+	rewards: [{
+		uid: "8fa2348e",
+		type: "xp",
+		xp: 1
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	x: -1.0d,
+	y: 3.5d,
+	text: [
+		"{oilcraft.54057756.e0986e5b.text.0}"
+	],
+	dependencies: [
+		"f394ced7"
+	],
+	tasks: [{
+		uid: "7d38be67",
+		type: "item",
+		title: "Лазурит",
+		items: [{
+			item: "minecraft:dye 1 4"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "a2c22c6d",
+		type: "item",
+		item: "minecraft:dye 1 4",
+		count: 3
+	},
+	{
+		uid: "25b66b0e",
+		type: "xp",
+		xp: 2
+	}]
+}

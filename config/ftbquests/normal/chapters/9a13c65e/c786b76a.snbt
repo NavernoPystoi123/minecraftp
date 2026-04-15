@@ -1,0 +1,40 @@
+{
+	title: "{oilcraft.9a13c65e.c786b76a.title}",
+	x: -3.0d,
+	y: 10.0d,
+	shape: "circle",
+	text: [
+		"{oilcraft.9a13c65e.c786b76a.text.0}"
+	],
+	dependencies: [
+		"904d395f"
+	],
+	tasks: [{
+		uid: "f41ac0d2",
+		type: "item",
+		items: [{
+			item: "minecraft:bow"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8e003632",
+		type: "item",
+		items: [{
+			item: "minecraft:arrow"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "c47b9e12",
+		type: "item",
+		item: "minecraft:arrow",
+		count: 8
+	},
+	{
+		uid: "a6490cd9",
+		type: "xp",
+		xp: 9
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	title: "{oilcraft.43dcb5a1.ccbd8cac.title}",
+	icon: {
+		id: "minecraft:emerald",
+		tag: {
+			ench: [{
+				lvl: 1s,
+				id: 0s
+			}],
+			RepairCost: 1
+		}
+	},
+	x: 3.0d,
+	y: -5.5d,
+	description: "Совершить 1 000 сделок с крестьянином",
+	text: [
+		""
+	],
+	dependencies: [
+		"fd1051b5"
+	],
+	tasks: [{
+		uid: "fd997653",
+		type: "stat",
+		disable_toast: true,
+		stat: "stat.tradedWithVillager",
+		value: 1000
+	}],
+	rewards: [{
+		uid: "30f2dffe",
+		type: "xp",
+		xp: 5000
+	}]
+}

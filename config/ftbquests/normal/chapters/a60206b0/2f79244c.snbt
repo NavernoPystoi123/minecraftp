@@ -1,0 +1,58 @@
+{
+	x: -0.5d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.a60206b0.2f79244c.text.0}"
+	],
+	dependencies: [
+		"2390582b"
+	],
+	tasks: [{
+		uid: "ef402378",
+		type: "item",
+		title: "Чертёж инженера",
+		items: [{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "components"
+			}
+		},
+		{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "molds"
+			}
+		},
+		{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "bullet"
+			}
+		},
+		{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "specialBullet"
+			}
+		},
+		{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "electrode"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1d963917",
+		type: "item",
+		item: "minecraft:paper",
+		count: 3
+	},
+	{
+		uid: "1a16e7d4",
+		type: "xp",
+		xp: 3
+	}]
+}

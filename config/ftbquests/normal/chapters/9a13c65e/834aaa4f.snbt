@@ -1,0 +1,30 @@
+{
+	x: -5.0d,
+	y: 5.5d,
+	text: [
+		"{oilcraft.9a13c65e.834aaa4f.text.0}"
+	],
+	dependencies: [
+		"c27162d5"
+	],
+	tasks: [{
+		uid: "08e9f606",
+		type: "item",
+		items: [{
+			item: "animania:item_wagon"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3ba2c821",
+		type: "item",
+		item: "primal:bear_meat_raw",
+		count: 3
+	},
+	{
+		uid: "c2108596",
+		type: "xp",
+		xp: 6
+	}]
+}

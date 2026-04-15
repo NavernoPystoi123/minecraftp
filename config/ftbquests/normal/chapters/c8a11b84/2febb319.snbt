@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.c8a11b84.2febb319.title}",
+	x: 6.5d,
+	y: 3.0d,
+	text: [
+		"{oilcraft.c8a11b84.2febb319.text.0}"
+	],
+	dependencies: [
+		"2a7dcf07"
+	],
+	tasks: [{
+		uid: "117cfde1",
+		type: "checkmark",
+		title: "Постройте Экскаватор, и подготовтесь к нефтепереработке"
+	}],
+	rewards: [{
+		uid: "4f894d69",
+		type: "xp",
+		xp: 1
+	}]
+}

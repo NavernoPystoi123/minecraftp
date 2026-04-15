@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.9a13c65e.ff5566ae.title}",
+	x: -7.5d,
+	y: 8.0d,
+	shape: "octagon",
+	text: [
+		"{oilcraft.9a13c65e.ff5566ae.text.0}"
+	],
+	dependencies: [
+		"e68f9ca5"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "48a956ee",
+		type: "dimension",
+		dim: -1
+	}],
+	rewards: [{
+		uid: "04c9b921",
+		type: "xp",
+		xp: 40
+	}]
+}

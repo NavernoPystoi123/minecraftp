@@ -1,0 +1,25 @@
+{
+	x: -3.0d,
+	y: 11.5d,
+	text: [
+		"{oilcraft.9a13c65e.cb5edd80.text.0}"
+	],
+	dependencies: [
+		"a569a0aa"
+	],
+	tasks: [{
+		uid: "fcdf3840",
+		type: "checkmark",
+		title: "Рыбачьте, не принимая в этом участвие"
+	}],
+	rewards: [{
+		uid: "031c026c",
+		type: "item",
+		item: "waterstrainer:efficiency_meter"
+	},
+	{
+		uid: "28f182f5",
+		type: "xp",
+		xp: 1
+	}]
+}

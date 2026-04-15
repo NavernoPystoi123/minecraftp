@@ -1,0 +1,28 @@
+{
+	x: 8.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.b200e554.0990e579.text.0}"
+	],
+	dependencies: [
+		"674016db"
+	],
+	tasks: [{
+		uid: "1d8b3167",
+		type: "item",
+		items: [{
+			item: "minecraft:furnace"
+		}]
+	}],
+	rewards: [{
+		uid: "807eb528",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "a0cdb8fe",
+		type: "item",
+		item: "minecraft:bread",
+		count: 6
+	}]
+}

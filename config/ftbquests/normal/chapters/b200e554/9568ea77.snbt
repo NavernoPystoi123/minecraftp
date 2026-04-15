@@ -1,0 +1,67 @@
+{
+	title: "{oilcraft.b200e554.9568ea77.title}",
+	x: -1.0d,
+	y: -2.0d,
+	shape: "gear",
+	text: [
+		"{oilcraft.b200e554.9568ea77.text.0}",
+		"{oilcraft.b200e554.9568ea77.text.1}"
+	],
+	tasks: [{
+		uid: "e0783019",
+		type: "item",
+		items: [{
+			item: "primal:plant_fiber"
+		}],
+		count: 18L
+	},
+	{
+		uid: "b293b207",
+		type: "item",
+		items: [{
+			item: "minecraft:flint"
+		}],
+		count: 4L
+	},
+	{
+		uid: "e677daad",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "stickWood",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any stickWood"
+				}
+			}
+		}],
+		count: 6L
+	}],
+	rewards: [{
+		uid: "49c68f11",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "a15f378a",
+		type: "item",
+		item: "minecraft:stick",
+		count: 2
+	},
+	{
+		uid: "4c868a97",
+		type: "item",
+		item: "minecraft:flint"
+	},
+	{
+		uid: "4803010d",
+		type: "item",
+		item: "primal:plant_fiber",
+		count: 3
+	}]
+}

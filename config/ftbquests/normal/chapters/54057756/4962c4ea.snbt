@@ -1,0 +1,30 @@
+{
+	x: 11.0d,
+	y: 2.0d,
+	text: [
+		"{oilcraft.54057756.4962c4ea.text.0}"
+	],
+	dependencies: [
+		"5988ee06"
+	],
+	tasks: [{
+		uid: "1d1a25ff",
+		type: "item",
+		items: [{
+			item: "forgecraft:steelpickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cdb71d05",
+		type: "item",
+		item: "immersiveengineering:metal 1 8",
+		count: 3
+	},
+	{
+		uid: "7bae90a0",
+		type: "xp",
+		xp: 6
+	}]
+}

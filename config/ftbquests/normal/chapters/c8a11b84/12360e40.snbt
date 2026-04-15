@@ -1,0 +1,53 @@
+{
+	title: "{oilcraft.c8a11b84.12360e40.title}",
+	x: 14.5d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.c8a11b84.12360e40.text.0}"
+	],
+	dependencies: [
+		"bcc105c8"
+	],
+	tasks: [{
+		uid: "6c2938fc",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_extractor"
+		}],
+		count: 2L
+	},
+	{
+		uid: "e1cd9cc1",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_pump"
+		}],
+		count: 3L
+	},
+	{
+		uid: "cd2c4675",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_mixer"
+		}]
+	},
+	{
+		uid: "bfabb801",
+		type: "item",
+		items: [{
+			item: "vehicle:fluid_pipe"
+		}]
+	},
+	{
+		uid: "473e7ce4",
+		type: "item",
+		items: [{
+			item: "vehicle:fuel_drum"
+		}]
+	}],
+	rewards: [{
+		uid: "58f70be4",
+		type: "xp",
+		xp: 15
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.130c5e11.title}",
+	x: 0.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.130c5e11.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	tasks: [{
+		uid: "5c9f99dc",
+		type: "kill",
+		entity: "minecraft:husk",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "f2deabff",
+		type: "xp",
+		xp: 10
+	}]
+}

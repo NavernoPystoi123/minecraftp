@@ -1,0 +1,36 @@
+{
+	x: 1.0d,
+	y: 1.5d,
+	text: [
+		"{oilcraft.54057756.1d4e3ff4.text.0}"
+	],
+	dependencies: [
+		"9d6e49b0"
+	],
+	tasks: [{
+		uid: "36c20307",
+		type: "item",
+		title: "Механизированная коробка и вал",
+		items: [{
+			item: "betterwithmods:wooden_axle"
+		}],
+		count: 3L
+	},
+	{
+		uid: "f1fedcca",
+		type: "item",
+		items: [{
+			item: "betterwithmods:wooden_gearbox"
+		}]
+	}],
+	rewards: [{
+		uid: "596c81f0",
+		type: "item",
+		item: "betterwithmods:wooden_axle"
+	},
+	{
+		uid: "89f5d260",
+		type: "xp",
+		xp: 6
+	}]
+}

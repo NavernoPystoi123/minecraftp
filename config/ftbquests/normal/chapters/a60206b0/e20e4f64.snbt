@@ -1,0 +1,29 @@
+{
+	x: 5.5d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.a60206b0.e20e4f64.text.0}"
+	],
+	dependencies: [
+		"b6a7ca2a"
+	],
+	tasks: [{
+		uid: "829b72d0",
+		type: "item",
+		title: "Воздухонагреватель",
+		items: [{
+			item: "immersiveengineering:metal_device1"
+		}],
+		count: 2L
+	}],
+	rewards: [{
+		uid: "cc94cb87",
+		type: "item",
+		item: "immersiveengineering:metal_device1 1 1"
+	},
+	{
+		uid: "debd2b34",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,44 @@
+{
+	title: "{oilcraft.9a13c65e.1286105f.title}",
+	x: 3.5d,
+	y: 8.5d,
+	text: [
+		"{oilcraft.9a13c65e.1286105f.text.0}"
+	],
+	dependencies: [
+		"ccb792de"
+	],
+	tasks: [{
+		uid: "d656cfe8",
+		type: "item",
+		items: [{
+			item: "forgecraft:itemnbtcrucible"
+		}]
+	},
+	{
+		uid: "22da4cc7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					Size: 1,
+					Items: []
+				}
+			},
+			id: "forgecraft:slottedtongs"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "28ef1f0c",
+		type: "item",
+		item: "primal:charcoal_fair",
+		count: 8
+	},
+	{
+		uid: "f07b1806",
+		type: "xp",
+		xp: 9
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.10d3feca.title}",
+	x: -3.0d,
+	y: 2.5d,
+	description: "{oilcraft.43dcb5a1.10d3feca.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	tasks: [{
+		uid: "3ea14c6b",
+		type: "kill",
+		entity: "minecraft:creeper",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "c47899a0",
+		type: "xp",
+		xp: 10
+	}]
+}

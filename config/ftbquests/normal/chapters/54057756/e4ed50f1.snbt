@@ -1,0 +1,28 @@
+{
+	x: 4.5d,
+	y: 0.0d,
+	text: [
+		"{oilcraft.54057756.e4ed50f1.text.0}"
+	],
+	dependencies: [
+		"f9400cac"
+	],
+	tasks: [{
+		uid: "ae4ab050",
+		type: "item",
+		items: [{
+			item: "betterwithmods:unfired_pottery 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "195c2d98",
+		type: "item",
+		item: "minecraft:brick_block",
+		count: 3
+	},
+	{
+		uid: "a37bfe3b",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,120 @@
+---- Minecraft Crash Report ----
+// Hi. I'm Minecraft, and I'm a crashaholic.
+
+Time: 2026-04-15 13:35:02 SAMT
+Description: Exception in server tick loop
+
+Missing Mods:
+    unknown : need [7.6.0.1,): have missing
+
+net.minecraftforge.fml.common.MissingModsException: Mod treecapitator (TreeCapitator) requires [bspkrscore@[7.6.0.1,)]
+    at net.minecraftforge.fml.common.Loader.sortModList(Loader.java:266)
+    at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:572)
+    at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:98)
+    at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:333)
+    at net.minecraft.server.dedicated.DedicatedServer.init(DedicatedServer.java:125)
+    at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:486)
+    at java.lang.Thread.run(Unknown Source)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+  Minecraft Version: 1.12.2
+  Operating System: Windows 10 (amd64) version 10.0
+  Java Version: 1.8.0_401, Oracle Corporation
+  Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+  Memory: 682813520 bytes (651 MB) / 942669824 bytes (899 MB) up to 3790077952 bytes (3614 MB)
+  JVM Flags: 0 total;
+  IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+  FML: MCP 9.42 Powered by Forge 14.23.5.2860 56 mods loaded, 56 mods active
+       States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+       
+       | State | ID                   | Version                  | Source                                             | Signature                                |
+       |:----- |:-------------------- |:------------------------ |:-------------------------------------------------- |:---------------------------------------- |
+       | L     | minecraft            | 1.12.2                   | minecraft.jar                                      | None                                     |
+       | L     | mcp                  | 9.42                     | minecraft.jar                                      | None                                     |
+       | L     | FML                  | 8.0.99.99                | forge-1.12.2-14.23.5.2860.jar                      | e3c3d50c7c986df74c645c0ac54639741c90a557 |
+       | L     | forge                | 14.23.5.2860             | forge-1.12.2-14.23.5.2860.jar                      | e3c3d50c7c986df74c645c0ac54639741c90a557 |
+       | L     | smoothfontcore       | mc1.12.2-2.1.4           | minecraft.jar                                      | None                                     |
+       | L     | obfuscate            | 0.4.2                    | minecraft.jar                                      | None                                     |
+       | L     | treecapitator        | 1.43.0                   | [1.12]TreeCapitator-client-1.43.0.jar              | None                                     |
+       | L     | animania             | 2.0.3.28                 | animania-1.12.2-base-2.0.3.28.jar                  | None                                     |
+       | L     | antiqueatlas         | 4.6.3                    | antiqueatlas-1.12.2-4.6.3.jar                      | None                                     |
+       | L     | applecore            | 3.4.0                    | AppleCore-mc1.12.2-3.4.0.jar                       | None                                     |
+       | L     | aquaculture          | 1.6.8                    | Aquaculture-1.12.2-1.6.8.jar                       | None                                     |
+       | L     | auginter             | 1.1.0                    | auginter-1.1.0-1.12.x.jar                          | None                                     |
+       | L     | betterwithlib        | ${version}               | BetterWithLib-1.12-1.5.jar                         | None                                     |
+       | L     | betterwithmods       | 1.12-2.3.23              | BetterWithMods-1.12-2.3.23.jar                     | None                                     |
+       | L     | bnbgaminglib         | 2.17.6                   | BNBGamingLib-1.12.2-2.17.6.jar                     | None                                     |
+       | L     | chameleon            | 1.12-4.1.3               | Chameleon-1.12-4.1.3.jar                           | None                                     |
+       | L     | craftstudioapi       | 1.0.0                    | CraftStudioAPI-universal-1.0.1.95-mc1.12-alpha.jar | None                                     |
+       | L     | crafttweaker         | 4.1.20                   | CraftTweaker2-1.12-4.1.20.693.jar                  | None                                     |
+       | L     | crafttweakerjei      | 2.0.3                    | CraftTweaker2-1.12-4.1.20.693.jar                  | None                                     |
+       | L     | eleccoreloader       | 1.9.453                  | ElecCore-1.12.2-1.9.453.jar                        | None                                     |
+       | L     | eleccore             | 1.9.453                  | ElecCore-1.12.2-1.9.453.jar                        | None                                     |
+       | L     | forgecraft           | 1.6.51                   | ForgeCraft-1.6.51.jar                              | None                                     |
+       | L     | ftbbackups           | 1.1.0.1                  | FTBBackups-1.1.0.1.jar                             | None                                     |
+       | L     | ftblib               | 5.4.7.2                  | FTBLib-5.4.7.2.jar                                 | None                                     |
+       | L     | ftbquests            | 1202.9.0.15              | FTBQuests-1202.9.0.15.jar                          | None                                     |
+       | L     | harvestchevsky       | b1                       | gentleharvest-1.12--b1.jar                         | None                                     |
+       | L     | geolosys             | 3.0.10                   | Geolosys-1.12.2-3.0.10.jar                         | None                                     |
+       | L     | gravestone           | 1.10.3                   | gravestone-1.10.3.jar                              | None                                     |
+       | L     | hardcorebuoy         | ${version}               | HardcoreBuoy-1.12-1.1.0.jar                        | None                                     |
+       | L     | waila                | 1.8.26                   | Hwyla-1.8.26-B41_1.12.2.jar                        | None                                     |
+       | L     | immersivepetroleum   | 1.1.9                    | immersivepetroleum-1.12.2-1.1.9.jar                | None                                     |
+       | L     | immersiveposts       | 0.2.1                    | ImmersivePosts-0.2.1.jar                           | None                                     |
+       | L     | improvedbackpacks    | 1.12.2-1.5.0.0           | ImprovedBackpacks-1.12.2-1.5.0.0.jar               | None                                     |
+       | L     | inventorytweaks      | 1.63+release.109.220f184 | InventoryTweaks-1.63.jar                           | None                                     |
+       | L     | ironchest            | 1.12.2-7.0.67.844        | ironchest-1.12.2-7.0.72.847.jar                    | None                                     |
+       | L     | itemfilters          | 1.0.4.2                  | ItemFilters-1.0.4.2.jar                            | None                                     |
+       | L     | jei                  | 4.16.1.1001              | jei_1.12.2-4.16.1.1001.jar                         | None                                     |
+       | L     | mpbasic              | 1.4.7                    | mpbasic-1.12.2-1.4.11.jar                          | None                                     |
+       | L     | mputils              | 1.5.6                    | MPUtils-1.12.2-1.5.7.jar                           | None                                     |
+       | L     | naturescompass       | 1.8.5                    | NaturesCompass-1.12.2-1.8.5.jar                    | None                                     |
+       | L     | harvestcraft         | 1.12.2zb                 | Pam's+HarvestCraft+1.12.2zg.jar                    | None                                     |
+       | L     | primal               | 0.6.105                  | PrimalCore-1.12.2-0.6.105.jar                      | None                                     |
+       | L     | primal_tech          | 0.3.5                    | PrimalTech-0.3.5.jar                               | None                                     |
+       | L     | puddles              | 1.1                      | Puddles-1.1.jar                                    | None                                     |
+       | L     | rustic               | 1.1.7                    | rustic-1.1.7.jar                                   | None                                     |
+       | L     | sereneseasons        | 1.2.18                   | SereneSeasons-1.12.2-1.2.18-universal.jar          | None                                     |
+       | L     | storagenetwork       | 1.8.0                    | SimpleStorageNetwork-1.12.2-1.8.0.jar              | None                                     |
+       | L     | storagedrawers       | 5.2.2                    | StorageDrawers-1.12.2-5.4.2.jar                    | None                                     |
+       | L     | titlechanger         | 1.1.4                    | titlechanger-1.1.4.jar                             | None                                     |
+       | L     | twilightforest       | 3.11.1021                | twilightforest-1.12.2-3.11.1021-universal.jar      | None                                     |
+       | L     | vanillafix           | 1.0.10-150               | VanillaFix-1.0.10-150.jar                          | None                                     |
+       | L     | vehicle              | 0.44.1                   | vehicle-mod-0.44.1-1.12.2.jar                      | None                                     |
+       | L     | waterstrainer        | 3.3.0                    | WaterStrainer-1.12-3.3.0.jar                       | None                                     |
+       | L     | wawla                | 2.6.275                  | Wawla-1.12.2-2.6.275.jar                           | None                                     |
+       | L     | immersiveengineering | 0.12-98                  | ImmersiveEngineering-0.12-98.jar                   | None                                     |
+       | L     | phosphor-lighting    | 1.12.2-0.2.7             | phosphor-forge-mc1.12.2-0.2.7-universal.jar        | None                                     |
+  Loaded coremods (and transformers): IELoadingPlugin (ImmersiveEngineering-core-0.12-98.jar)
+                                        blusunrize.immersiveengineering.common.asm.IEClassTransformer
+                                      Inventory Tweaks Coremod (InventoryTweaks-1.63.jar)
+                                        invtweaks.forge.asm.ContainerTransformer
+                                      SSLoadingPlugin (SereneSeasons-1.12.2-1.2.18-universal.jar)
+                                        sereneseasons.asm.transformer.EntityRendererTransformer
+                                        sereneseasons.asm.transformer.WorldTransformer
+                                      VanillaFixLoadingPlugin (VanillaFix-1.0.10-150.jar)
+                                        
+                                      LoadingPlugin (ResourceLoader-MC1.12.1-1.5.3.jar)
+                                        lumien.resourceloader.asm.ClassTransformer
+                                      PhosphorFMLLoadingPlugin (phosphor-forge-mc1.12.2-0.2.7-universal.jar)
+                                        
+                                      AppleCore (AppleCore-mc1.12.2-3.4.0.jar)
+                                        squeek.applecore.asm.TransformerModuleHandler
+                                      CorePlugin (SmoothFont-mc1.12.2-2.1.4.jar)
+                                        bre.smoothfont.asm.Transformer
+                                      ObfuscatePlugin (obfuscate-0.4.2-1.12.2.jar)
+                                        com.mrcrayfish.obfuscate.asm.ObfuscateTransformer
+                                      CTMCorePlugin (CTM-MC1.12.2-1.0.2.31.jar)
+                                        team.chisel.ctm.client.asm.CTMTransformer
+                                      LoadingPlugin (HardcoreBuoy-1.12-1.1.0.jar)
+                                        betterwithmods.core.ClassTransformer
+                                      LoadingPlugin (BetterWithLib-1.12-1.5.jar)
+                                        betterwithmods.library.core.ClassTransformer
+  Suspected Mods: Unknown
+  Profiler Position: N/A (disabled)
+  Is Modded: Definitely; Server brand changed to 'fml,forge'
+  Type: Dedicated Server (map_server.txt)

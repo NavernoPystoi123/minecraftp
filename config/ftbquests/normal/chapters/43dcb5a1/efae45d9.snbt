@@ -1,0 +1,24 @@
+{
+	title: "{oilcraft.43dcb5a1.efae45d9.title}",
+	icon: "twilightforest:miniature_structure",
+	x: 2.5d,
+	y: 6.5d,
+	shape: "rsquare",
+	description: "{oilcraft.43dcb5a1.efae45d9.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"5e40b15b"
+	],
+	tasks: [{
+		uid: "3331fb83",
+		type: "dimension",
+		dim: 7
+	}],
+	rewards: [{
+		uid: "e57a57b1",
+		type: "xp",
+		xp: 20
+	}]
+}

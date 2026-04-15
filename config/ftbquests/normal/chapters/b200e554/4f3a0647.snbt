@@ -1,0 +1,36 @@
+{
+	title: "{oilcraft.b200e554.4f3a0647.title}",
+	x: 2.0d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.4f3a0647.text.0}"
+	],
+	dependencies: [
+		"a02e7fc6",
+		"e07197a3"
+	],
+	tasks: [{
+		uid: "77bea520",
+		type: "item",
+		items: [{
+			item: "primal:flint_hatchet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "34222ad7",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "412df896",
+		type: "item",
+		item: "primal:bone_hatchet"
+	},
+	{
+		uid: "b16308b1",
+		type: "item",
+		item: "minecraft:apple"
+	}]
+}

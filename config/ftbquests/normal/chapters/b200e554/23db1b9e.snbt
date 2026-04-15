@@ -1,0 +1,29 @@
+{
+	x: 8.0d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.b200e554.23db1b9e.text.0}"
+	],
+	dependencies: [
+		"a671de25"
+	],
+	tasks: [{
+		uid: "4bb3a5a8",
+		type: "item",
+		items: [{
+			item: "minecraft:clay_ball"
+		}],
+		count: 20L
+	}],
+	rewards: [{
+		uid: "6bf8d404",
+		type: "xp",
+		xp: 2
+	},
+	{
+		uid: "96665195",
+		type: "item",
+		item: "minecraft:clay_ball",
+		count: 4
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	title: "{oilcraft.b200e554.c9c5a832.title}",
+	x: 1.0d,
+	y: -4.5d,
+	text: [
+		"{oilcraft.b200e554.c9c5a832.text.0}"
+	],
+	dependencies: [
+		"23fa7c1e"
+	],
+	tasks: [{
+		uid: "62930ab2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					data: "fishtrap",
+					id: "ore"
+				}
+			},
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any fishtrap"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "01f8ce52",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "4a2f0548",
+		type: "item",
+		item: "minecraft:pumpkin_seeds",
+		count: 4
+	}]
+}

@@ -1,0 +1,94 @@
+{
+	title: "{oilcraft.c8a11b84.56f27864.title}",
+	x: -2.5d,
+	y: 1.0d,
+	shape: "gear",
+	text: [
+		"{oilcraft.c8a11b84.56f27864.text.0}"
+	],
+	dependencies: [
+		"228a84da"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c8375adc",
+		type: "item",
+		items: [{
+			item: "minecraft:cauldron"
+		}]
+	},
+	{
+		uid: "c23632d2",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:storage_slab 1 8"
+		}],
+		count: 14L
+	},
+	{
+		uid: "d55afd34",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 1 8"
+		}],
+		count: 8L
+	},
+	{
+		uid: "e61e6d45",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:storage 1 8"
+		}],
+		count: 6L
+	},
+	{
+		uid: "05de1e5b",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 5L
+	},
+	{
+		uid: "7eca3605",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	},
+	{
+		uid: "42083fa7",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 2"
+		}],
+		count: 27L
+	},
+	{
+		uid: "16eeb58d",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 4"
+		}],
+		count: 10L
+	},
+	{
+		uid: "10bf7fbb",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 5"
+		}],
+		count: 5L
+	}],
+	rewards: [{
+		uid: "adbefc36",
+		type: "item",
+		item: "immersiveengineering:metal 1 8",
+		count: 10
+	},
+	{
+		uid: "fabd8b73",
+		type: "xp",
+		xp: 27
+	}]
+}

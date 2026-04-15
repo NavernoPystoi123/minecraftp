@@ -1,0 +1,27 @@
+{
+	x: 15.0d,
+	y: -0.5d,
+	text: [
+		"{oilcraft.54057756.86387b13.text.0}"
+	],
+	dependencies: [
+		"9bcc703d"
+	],
+	tasks: [{
+		uid: "a3c4c823",
+		type: "item",
+		items: [{
+			item: "twilightforest:raven_feather"
+		}]
+	}],
+	rewards: [{
+		uid: "8e542310",
+		type: "item",
+		item: "twilightforest:raven_feather"
+	},
+	{
+		uid: "c86fb947",
+		type: "xp",
+		xp: 2
+	}]
+}

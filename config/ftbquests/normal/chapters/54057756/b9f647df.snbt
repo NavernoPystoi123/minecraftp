@@ -1,0 +1,23 @@
+{
+	x: 8.0d,
+	y: -5.0d,
+	text: [
+		"{oilcraft.54057756.b9f647df.text.0}",
+		"{oilcraft.54057756.b9f647df.text.1}"
+	],
+	dependencies: [
+		"651e15c1"
+	],
+	tasks: [{
+		uid: "ce0555d8",
+		type: "item",
+		items: [{
+			item: "twilightforest:alpha_fur"
+		}]
+	}],
+	rewards: [{
+		uid: "3d5cfc5d",
+		type: "xp",
+		xp: 10
+	}]
+}

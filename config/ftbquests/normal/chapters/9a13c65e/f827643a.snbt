@@ -1,0 +1,26 @@
+{
+	x: 5.5d,
+	y: 7.5d,
+	dependencies: [
+		"602d74ea"
+	],
+	tasks: [{
+		uid: "1db05252",
+		type: "item",
+		items: [{
+			item: "geolosys:field_manual"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "83860ca1",
+		type: "xp",
+		xp: 3
+	},
+	{
+		uid: "1582884c",
+		type: "item",
+		item: "geolosys:pro_pick"
+	}]
+}

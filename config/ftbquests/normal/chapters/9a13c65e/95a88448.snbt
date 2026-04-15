@@ -1,0 +1,36 @@
+{
+	title: "{oilcraft.9a13c65e.95a88448.title}",
+	x: -4.5d,
+	y: 9.0d,
+	text: [
+		"{oilcraft.9a13c65e.95a88448.text.0}"
+	],
+	dependencies: [
+		"6090c01a"
+	],
+	tasks: [{
+		uid: "d4172f2e",
+		type: "item",
+		items: [{
+			item: "rustic:retort"
+		}],
+		count: 2L
+	},
+	{
+		uid: "c28380a5",
+		type: "item",
+		items: [{
+			item: "rustic:condenser"
+		}]
+	}],
+	rewards: [{
+		uid: "f099b1a5",
+		type: "item",
+		item: "rustic:book"
+	},
+	{
+		uid: "7f8c066e",
+		type: "xp",
+		xp: 6
+	}]
+}

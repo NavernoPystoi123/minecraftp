@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.a5cbad64.title}",
+	x: -1.0d,
+	y: 5.5d,
+	description: "{oilcraft.43dcb5a1.a5cbad64.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"6fd3a0b6"
+	],
+	tasks: [{
+		uid: "0ff8c95f",
+		type: "kill",
+		entity: "twilightforest:mosquito_swarm",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "c79521d9",
+		type: "xp",
+		xp: 40
+	}]
+}

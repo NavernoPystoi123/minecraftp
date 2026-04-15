@@ -1,0 +1,39 @@
+{
+	title: "{oilcraft.a60206b0.e0143af6.title}",
+	x: 3.0d,
+	y: -8.0d,
+	shape: "gear",
+	text: [
+		"{oilcraft.a60206b0.e0143af6.text.0}"
+	],
+	dependencies: [
+		"68c62c86"
+	],
+	hide: true,
+	tasks: [{
+		uid: "427c0347",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 2"
+		}],
+		count: 27L
+	},
+	{
+		uid: "d7831984",
+		type: "item",
+		items: [{
+			item: "minecraft:hopper"
+		}]
+	}],
+	rewards: [{
+		uid: "f98b0018",
+		type: "item",
+		item: "immersiveengineering:metal 1 8",
+		count: 3
+	},
+	{
+		uid: "0fad364d",
+		type: "xp",
+		xp: 6
+	}]
+}

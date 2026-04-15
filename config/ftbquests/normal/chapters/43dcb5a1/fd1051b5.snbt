@@ -1,0 +1,25 @@
+{
+	title: "{oilcraft.43dcb5a1.fd1051b5.title}",
+	icon: "minecraft:emerald",
+	x: 3.0d,
+	y: -4.5d,
+	description: "{oilcraft.43dcb5a1.fd1051b5.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"75fe504e"
+	],
+	tasks: [{
+		uid: "20790e0b",
+		type: "stat",
+		disable_toast: true,
+		stat: "stat.tradedWithVillager",
+		value: 100
+	}],
+	rewards: [{
+		uid: "3aa1021f",
+		type: "xp",
+		xp: 500
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	x: 8.5d,
+	y: -3.5d,
+	text: [
+		"{oilcraft.b200e554.054f8bb9.text.0}"
+	],
+	dependencies: [
+		"23db1b9e",
+		"0990e579"
+	],
+	tasks: [{
+		uid: "9352c492",
+		type: "item",
+		items: [{
+			id: "primal:bucket_clay",
+			tag: {
+				Fluid: {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "d51dddfe",
+		type: "xp",
+		xp: 6
+	},
+	{
+		uid: "4c39cd69",
+		type: "item",
+		item: "primal:fire_bow"
+	}]
+}

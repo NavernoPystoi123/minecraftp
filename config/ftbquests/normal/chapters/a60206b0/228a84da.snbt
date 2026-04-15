@@ -1,0 +1,22 @@
+{
+	x: -6.5d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"{oilcraft.a60206b0.228a84da.text.0}"
+	],
+	dependencies: [
+		"516da61b"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "cad71548",
+		type: "checkmark",
+		title: "Постройте дробитель"
+	}],
+	rewards: [{
+		uid: "ed69fc58",
+		type: "xp",
+		xp: 80
+	}]
+}

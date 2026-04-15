@@ -1,0 +1,23 @@
+{
+	x: 1.0d,
+	y: 3.5d,
+	text: [
+		"{oilcraft.54057756.ad29ae25.text.0}"
+	],
+	dependencies: [
+		"a071f2a9"
+	],
+	tasks: [{
+		uid: "5e3b28b5",
+		type: "item",
+		items: [{
+			id: "naturescompass:naturescompass",
+			tag: {}
+		}]
+	}],
+	rewards: [{
+		uid: "56c96500",
+		type: "xp",
+		xp: 6
+	}]
+}

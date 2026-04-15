@@ -1,0 +1,31 @@
+{
+	title: "{oilcraft.9a13c65e.be247437.title}",
+	x: 0.5d,
+	y: 5.5d,
+	text: [
+		"{oilcraft.9a13c65e.be247437.text.0}"
+	],
+	dependencies: [
+		"069f002d"
+	],
+	tasks: [{
+		uid: "6a693ff1",
+		type: "item",
+		title: "Кожа, но не то...",
+		items: [{
+			item: "primal:hide_tanned"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "f80cbbc9",
+		type: "item",
+		item: "primal:leather_boiled",
+		count: 3
+	},
+	{
+		uid: "c113b9dc",
+		type: "xp",
+		xp: 3
+	}]
+}

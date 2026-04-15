@@ -1,0 +1,23 @@
+{
+	x: -3.5d,
+	y: -2.0d,
+	text: [
+		"{oilcraft.a60206b0.930d4aed.text.0}"
+	],
+	dependencies: [
+		"fc4cc1ab"
+	],
+	tasks: [{
+		uid: "8ee4ff6b",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fff41294",
+		type: "xp",
+		xp: 3
+	}]
+}

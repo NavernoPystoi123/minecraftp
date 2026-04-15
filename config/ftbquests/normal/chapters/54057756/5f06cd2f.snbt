@@ -1,0 +1,29 @@
+{
+	x: -5.0d,
+	y: -1.0d,
+	text: [
+		"{oilcraft.54057756.5f06cd2f.text.0}"
+	],
+	dependencies: [
+		"d82f0773"
+	],
+	tasks: [{
+		uid: "2c32825f",
+		type: "item",
+		title: "Необычный глаз",
+		items: [{
+			item: "minecraft:ender_eye"
+		}],
+		count: 9L
+	}],
+	rewards: [{
+		uid: "79e79480",
+		type: "item",
+		item: "minecraft:ender_eye"
+	},
+	{
+		uid: "c43e93e1",
+		type: "xp",
+		xp: 3
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 14.0d,
+	y: -4.5d,
+	text: [
+		"{oilcraft.54057756.edb2d537.text.0}",
+		"{oilcraft.54057756.edb2d537.text.1}",
+		"{oilcraft.54057756.edb2d537.text.2}",
+		"{oilcraft.54057756.edb2d537.text.3}"
+	],
+	dependencies: [
+		"3e0fb3ad"
+	],
+	tasks: [{
+		uid: "d0a2c378",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "9a8e2fd2",
+		type: "xp",
+		xp: 10
+	}]
+}

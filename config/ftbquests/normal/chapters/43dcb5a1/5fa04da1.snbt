@@ -1,0 +1,25 @@
+{
+	title: "{oilcraft.43dcb5a1.5fa04da1.title}",
+	icon: "minecraft:iron_sword",
+	x: 4.0d,
+	y: -3.5d,
+	description: "{oilcraft.43dcb5a1.5fa04da1.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"ec04cd33"
+	],
+	tasks: [{
+		uid: "3803f27f",
+		type: "stat",
+		disable_toast: true,
+		stat: "stat.mobKills",
+		value: 500
+	}],
+	rewards: [{
+		uid: "412c960d",
+		type: "xp",
+		xp: 500
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "{oilcraft.43dcb5a1.59d2d756.title}",
+	icon: "minecraft:elytra",
+	x: 0.0d,
+	y: -3.5d,
+	description: "{oilcraft.43dcb5a1.59d2d756.description}",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "7886f5de",
+		type: "stat",
+		stat: "stat.aviateOneCm",
+		value: 1
+	}],
+	rewards: [{
+		uid: "6a494100",
+		type: "xp",
+		xp: 400
+	}]
+}

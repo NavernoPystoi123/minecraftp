@@ -1,0 +1,23 @@
+{
+	title: "{oilcraft.43dcb5a1.165f90c5.title}",
+	x: -1.0d,
+	y: 6.5d,
+	description: "{oilcraft.43dcb5a1.165f90c5.description}",
+	text: [
+		""
+	],
+	dependencies: [
+		"efae45d9"
+	],
+	tasks: [{
+		uid: "e42fb431",
+		type: "kill",
+		entity: "twilightforest:tower_broodling",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "8371c6e3",
+		type: "xp",
+		xp: 40
+	}]
+}

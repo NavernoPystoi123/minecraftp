@@ -1,26 +1,7 @@
 {
-  "twilightforest:alt/treasures/glass_sword": {
+  "minecraft:recipes/misc/bone_meal_from_bone": {
     "criteria": {
-      "glass_sword": "2026-04-15 13:40:30 +0400"
-    },
-    "done": true
-  },
-  "twilightforest:alt/treasures/fiery_tool_set": {
-    "criteria": {
-      "sword": "2026-04-15 13:39:47 +0400"
-    },
-    "done": true
-  },
-  "twilightforest:alt/treasures/tools": {
-    "criteria": {
-      "2": "2026-04-15 13:39:47 +0400",
-      "3": "2026-04-15 13:39:47 +0400"
-    },
-    "done": true
-  },
-  "twilightforest:alt/treasures/fiery_blood_tears": {
-    "criteria": {
-      "tools": "2026-04-15 13:39:47 +0400"
+      "has_bone": "2026-04-15 16:08:20 +0400"
     },
     "done": true
   },
@@ -42,28 +23,24 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/black_bed": {
+    "criteria": {
+      "has_black_wool": "2026-04-15 16:08:20 +0400"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/painting": {
     "criteria": {
       "has_wool": "2026-04-15 13:39:49 +0400"
     },
     "done": true
   },
-  "twilightforest:fiery_set": {
-    "criteria": {
-      "sword": "2026-04-15 13:39:47 +0400"
-    },
-    "done": false
-  },
-  "twilightforest:alt/entities/roving_cube": {
-    "criteria": {
-      "hurt": "2026-04-15 13:40:47 +0400"
-    },
-    "done": true
-  },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "birch_forest": "2026-04-15 13:39:11 +0400",
-      "taiga": "2026-04-15 13:37:32 +0400"
+      "taiga": "2026-04-15 13:37:32 +0400",
+      "redwood_taiga": "2026-04-15 16:10:23 +0400",
+      "river": "2026-04-15 16:10:17 +0400"
     },
     "done": false
   }
